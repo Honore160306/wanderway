@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c31qusgympd6r"]
 
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_j6f21"]
+[ext_resource type="PackedScene" uid="uid://dw1hi2s13prsm" path="res://scenes/scene 3/computer.tscn" id="2_ixwfk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_j6f21"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -158,305 +159,318 @@ use_collision = true
 size = Vector3(14.270378, 0.61486816, 4.788498)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise" type="Node3D" parent="environnement/decort" unique_id=992526522]
+[node name="table_chaisee" type="Node3D" parent="environnement/decort" unique_id=1780596159]
+
+[node name="table_chaise" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=992526522]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.4579315, 1.9306877, -16.841118)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise" unique_id=117444185]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise" unique_id=117444185]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5321269, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(2.1845703, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise/table" unique_id=138073548]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise/table" unique_id=138073548]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise" unique_id=742145611]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise" unique_id=742145611]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5321269, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise/chaise" unique_id=109143582]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise/chaise" unique_id=109143582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise/chaise" unique_id=1371497099]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise/chaise" unique_id=1371497099]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise2" type="Node3D" parent="environnement/decort" unique_id=1022466386]
+[node name="table_chaise2" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1022466386]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.181146, 1.9306877, -10.363374)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise2" unique_id=1332698885]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise2" unique_id=1332698885]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise2/table" unique_id=1553502460]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise2/table" unique_id=1553502460]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise2" unique_id=2129885420]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise2" unique_id=2129885420]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise2/chaise" unique_id=657544501]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise2/chaise" unique_id=657544501]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise2/chaise" unique_id=882140492]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise2/chaise" unique_id=882140492]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise3" type="Node3D" parent="environnement/decort" unique_id=1549652213]
+[node name="table_chaise3" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1549652213]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.181146, 1.9306877, -3.9483352)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise3" unique_id=1023234603]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise3" unique_id=1023234603]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise3/table" unique_id=2136582899]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise3/table" unique_id=2136582899]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise3" unique_id=1427128928]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise3" unique_id=1427128928]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise3/chaise" unique_id=1826850119]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise3/chaise" unique_id=1826850119]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise3/chaise" unique_id=1227731842]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise3/chaise" unique_id=1227731842]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise4" type="Node3D" parent="environnement/decort" unique_id=1466283155]
+[node name="table_chaise4" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1466283155]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.181146, 1.9306877, 1.9751005)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise4" unique_id=1721929320]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise4" unique_id=1721929320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise4/table" unique_id=2123101325]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise4/table" unique_id=2123101325]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise4" unique_id=1527433959]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise4" unique_id=1527433959]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise4/chaise" unique_id=589779527]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise4/chaise" unique_id=589779527]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise4/chaise" unique_id=1245776964]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise4/chaise" unique_id=1245776964]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise5" type="Node3D" parent="environnement/decort" unique_id=1737690231]
+[node name="table_chaise5" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1737690231]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.181146, 1.9306877, 8.390139)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise5" unique_id=1244594061]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise5" unique_id=1244594061]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise5/table" unique_id=584303714]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise5/table" unique_id=584303714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise5" unique_id=896575172]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise5" unique_id=896575172]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise5/chaise" unique_id=2089678104]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise5/chaise" unique_id=2089678104]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise5/chaise" unique_id=1273289630]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise5/chaise" unique_id=1273289630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise6" type="Node3D" parent="environnement/decort" unique_id=1691704218]
+[node name="table_chaise6" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1691704218]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.099478, 1.9306877, -10.363374)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise6" unique_id=2037190910]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise6" unique_id=2037190910]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise6/table" unique_id=723594041]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise6/table" unique_id=723594041]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise6" unique_id=1464368416]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise6" unique_id=1464368416]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise6/chaise" unique_id=348315965]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise6/chaise" unique_id=348315965]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise6/chaise" unique_id=1593191947]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise6/chaise" unique_id=1593191947]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise7" type="Node3D" parent="environnement/decort" unique_id=574331387]
+[node name="table_chaise7" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=574331387]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.099478, 1.9306877, -3.9483352)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise7" unique_id=1790451432]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise7" unique_id=1790451432]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise7/table" unique_id=1187909220]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise7/table" unique_id=1187909220]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise7" unique_id=552050953]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise7" unique_id=552050953]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise7/chaise" unique_id=1765870647]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise7/chaise" unique_id=1765870647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise7/chaise" unique_id=1228943657]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise7/chaise" unique_id=1228943657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise8" type="Node3D" parent="environnement/decort" unique_id=1991745969]
+[node name="table_chaise8" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1991745969]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.099478, 1.9306877, 1.9751005)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise8" unique_id=1332174348]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise8" unique_id=1332174348]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise8/table" unique_id=802415971]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise8/table" unique_id=802415971]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise8" unique_id=795502761]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise8" unique_id=795502761]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise8/chaise" unique_id=105756571]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise8/chaise" unique_id=105756571]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise8/chaise" unique_id=195435474]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise8/chaise" unique_id=195435474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise9" type="Node3D" parent="environnement/decort" unique_id=682592782]
+[node name="table_chaise9" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=682592782]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.099478, 1.9306877, 8.390139)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise9" unique_id=668659932]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise9" unique_id=668659932]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise9/table" unique_id=1249033402]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise9/table" unique_id=1249033402]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise9" unique_id=1199917693]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise9" unique_id=1199917693]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise9/chaise" unique_id=1677378029]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise9/chaise" unique_id=1677378029]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise9/chaise" unique_id=934309705]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise9/chaise" unique_id=934309705]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="table_chaise10" type="Node3D" parent="environnement/decort" unique_id=1812692809]
+[node name="table_chaise10" type="Node3D" parent="environnement/decort/table_chaisee" unique_id=1812692809]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.099478, 1.9306877, 14.161497)
 
-[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaise10" unique_id=781009190]
+[node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise10" unique_id=781009190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9236603, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(14.203125, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise10/table" unique_id=575565532]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise10/table" unique_id=575565532]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.70563555, 0)
 size = Vector3(0.21264648, 1.3398438, 0.7753906)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaise10" unique_id=1152940449]
+[node name="chaise" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise10" unique_id=1152940449]
 transform = Transform3D(8.892009, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 0.5321264, 1.0997441, -2.9745407)
 use_collision = true
 size = Vector3(1.4377441, 0.30371094, 1.0888672)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaise10/chaise" unique_id=555664828]
+[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise10/chaise" unique_id=555664828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4018407, -0.5274868)
 size = Vector3(1.4377441, 1.1187744, 0.11791992)
 material = SubResource("StandardMaterial3D_2xt27")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaise10/chaise" unique_id=541629556]
+[node name="CSGBox3D3" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise10/chaise" unique_id=541629556]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85700274, 0)
 size = Vector3(0.21264648, 1.0371094, 0.38378906)
 material = SubResource("StandardMaterial3D_2xt27")
+
+[node name="computer" type="Node3D" parent="environnement/decort" unique_id=1651863960]
+
+[node name="computer" parent="environnement/decort/computer" unique_id=1917330033 instance=ExtResource("2_ixwfk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2036433, 3.1975503, 2.4285955)
+
+[node name="computer3" parent="environnement/decort/computer" unique_id=308950051 instance=ExtResource("2_ixwfk")]
+transform = Transform3D(0.7899348, 0, 0.61319077, 0, 1, 0, -0.61319077, 0, 0.7899348, -4.569223, 3.1975503, -3.5326147)
+
+[node name="computer2" parent="environnement/decort/computer" unique_id=1918995593 instance=ExtResource("2_ixwfk")]
+transform = Transform3D(0.7908157, 0, -0.6120543, 0, 1, 0, 0.6120543, 0, 0.7908157, 9.403574, 3.1975503, 2.4285955)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=705379001]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.469511, 2.1941543)
