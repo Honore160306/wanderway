@@ -3,17 +3,18 @@
 	"nom": "Narrateur",
 	"lignes": [
 	  "Une nouvelle journée commence",
-      "Aujourd'hui Lucas doit se rendre à l'université",
+	  "Aujourd'hui Lucas doit se rendre à l'université",
 	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
-      "Vas dans la cuisine"
+      "Appuie sur E pour parler ou interagir avec les objets.",
+      "Rends-toi dans la cuisine."
 	]
   },
   
   "cuisine_arrivee": {
 	"nom": "Narrateur",
 	"lignes": [
-	  "La cuisine est en pleine activité.",
-      "Ta grand-mère semble avoir besoin d'aide."
+	  "Lucas arrive dans la cuisine.",
+      "Sa grand-mère semble avoir besoin d'aide."
 	]
   },
 
@@ -27,10 +28,10 @@
   },
   
   "cuisine-lucas": {
-    "nom": "Lucas",
+	"nom": "Lucas",
 	"lignes": [
 	  "Bonjour Mamie, je suis prêt pour l'université !",
-      "Je vais t'aider à trier le linge avant de partir",
+	  "Je vais t'aider à trier le linge avant de partir",
       "Appuie sur E pour trier le linge"
 	]
   },
@@ -44,15 +45,16 @@
         ]
     }
 
-  "arret_bus_arrivee": {
+    "arret-bus-arrivee": {
 	"nom": "Narrateur",
 	"lignes": [
-        "Maintenant, tu peux partir à l'université."
-        "Vas sur l'arrêt de bus pour prendre le bus."
+        "Lucas quitte la maison et se dirige vers l'arrêt de bus.",
+        "Il doit se dépêcher pour arriver à l'université à l'heure.",
+        "Rends-toi à l'arrêt de bus pour prendre le bus."
 	]
-  },
+   },
 
-  "arret_bus_lucas": {
+  "arret-bus-lucas": {
 	"nom": "Lucas",
 	"lignes": [
         "Oh non ! J'ai raté le bus !",
@@ -60,4 +62,12 @@
 	]
   },
 
+  "typerace-fin": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
+      "Tu as développé ta vitesse et ta précision de frappe.",
+      "Merci pour ta participation !"
+    ]
+  }
 }
