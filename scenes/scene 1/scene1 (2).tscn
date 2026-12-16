@@ -40,6 +40,7 @@ radius = 0.5810547
 height = 2.6610107
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cmq7j"]
+height = 2.2148438
 
 [node name="Scene1" type="Node3D" unique_id=1136385969]
 
@@ -70,7 +71,7 @@ transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.645300
 [node name="CSG" type="Node3D" parent="environnement" unique_id=1823425692]
 
 [node name="CSGBox3D" type="CSGBox3D" parent="environnement/CSG" unique_id=912872921]
-transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, -1.1804707, 1.6659504, 0.27144957)
+transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, -1.1804707, 1.6659504, 1.1936908)
 use_collision = true
 size = Vector3(34.136597, 0.2626953, 47.1416)
 material = SubResource("StandardMaterial3D_0tytd")
@@ -161,7 +162,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.925902, 0.05997753, -15.455
 size = Vector3(12.217651, 5.362091, 7.094488)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=1591841941]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.357984, 5.77721, -2.314674)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2786608, 9.596369, 6.557709)
 light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
 light_energy = 5.436
 light_indirect_energy = 2.109
@@ -178,4 +179,5 @@ transform = Transform3D(0.92608285, 0, 0, 0, 0.92608285, 0, 0, 0, 0.92608285, -1
 mesh = SubResource("CapsuleMesh_cmq7j")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1240198437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.803175, 2.950293, -4.9753113)
 shape = SubResource("CapsuleShape3D_cmq7j")
