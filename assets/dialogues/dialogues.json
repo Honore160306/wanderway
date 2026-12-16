@@ -5,22 +5,23 @@
 	  "Une nouvelle journée commence",
       "Aujourd'hui Lucas doit se rendre à l'université",
 	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
-      "Vas dans la cuisine"
+      "Appuie sur E pour parler ou interagir avec les objets.",
+      "Rends-toi dans la cuisine."
 	]
   },
   
   "cuisine_arrivee": {
 	"nom": "Narrateur",
 	"lignes": [
-	  "La cuisine est en pleine activité.",
-      "Ta grand-mère semble avoir besoin d'aide."
+	  "Lucas arrive dans la cuisine.",
+      "Sa grand-mère semble avoir besoin d'aide."
 	]
   },
 
   "cuisine-grandmere": {
 	"nom": "Mamie",
 	"lignes": [
-	  "Bonjour Lucas, tu es prêt pour l'université ?",
+	  "Bonjour Lucas, tu es prêt pour aller à l'université ?",
       "Si tu es prêt, aide-moi à trier le linge avant de partir",
       "Appuie sur E pour repondre"
 	]
@@ -40,24 +41,105 @@
         "nom": "Mamie",
         "lignes": [
             "Merci Lucas, tu es un bon garçon.",
-            "Maintenant, tu peux partir à l'université."
+            "Maintenant, tu peux partir à l'université. Bonne journée ! soit sage !"
         ]
-    }
+    },
 
-  "arret_bus_arrivee": {
+    "arret-bus-arrivee": {
 	"nom": "Narrateur",
 	"lignes": [
-        "Maintenant, tu peux partir à l'université."
-        "Vas sur l'arrêt de bus pour prendre le bus."
+        "Lucas quitte la maison et se dirige vers l'arrêt de bus.",
+        "Il doit se dépêcher pour arriver à l'université à l'heure.",
+        "Rends-toi à l'arrêt de bus pour prendre le bus."
 	]
-  },
+   },
 
-  "arret_bus_lucas": {
+  "arret-bus-lucas": {
 	"nom": "Lucas",
 	"lignes": [
         "Oh non ! J'ai raté le bus !",
-        "Clique E pour rattraper le bus."
+        "Je dois absolument le rattraper !",
+        "Appuie sur E pour commencer la course-poursuite."
 	]
   },
 
+  "arret-bus-fin": {
+	"nom": "Narrateur",
+	"lignes": [
+        "Lucas a réussi à rattraper le bus.",
+        "Il peut maintenant se rendre à l'université."
+	]
+  },
+
+  "universite-arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Lucas arrive enfin à l'université.",
+      "Malheureusement, il est arrivé en retard.",
+      "Il doit maintenant entrer dans sa salle de classe."
+    ]
+  },
+
+  "classe-professeur": {
+    "nom": "Professeur",
+    "lignes": [
+      "Bonjour Lucas ! Pourquoi arrives-tu en retard aujourd'hui ?",
+      "Le cours a déjà commencé."
+    ]
+  },
+
+
+  "classe-lucas": {
+    "nom": "Lucas",
+    "lignes": [
+      "Bonjour Monsieur ! Je suis désolé pour mon retard.",
+      "J'ai raté le bus ce matin et j'ai dû courir pour le rattraper."
+    ]
+  },
+
+  "classe-professeur-reponse": {
+    "nom": "Professeur",
+    "lignes": [
+      "Je comprends, Lucas.",
+      "Mais tu dois mieux organiser ton temps pour éviter ce genre de situation.",
+      "Essaie de partir plus tôt la prochaine fois.",
+      "Maintenant, installe-toi et prépare-toi pour l'activité du jour."
+    ]
+  },  
+
+  "classe-lucas-fin": {
+    "nom": "Lucas",
+    "lignes": [
+      "D'accord Monsieur, je ferai attention la prochaine fois.",
+      "Je vais me préparer pour le cours."
+    ]
+  },
+
+  "salle-info-arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Après la discussion avec le professeur, Lucas se rend sur sa place.",
+      "Aujourd'hui, une activité de TypeRacer est prévue.",
+      "Installe-toi devant un ordinateur."
+    ]
+  },
+
+  "typerace-intro": {
+    "nom": "Lucas",
+    "lignes": [
+      "Ok, nous allons utiliser TypeRacer aujourd'hui.",
+      "Je dois taper les phrases affichées le plus rapidement possible.",
+      "La précision est aussi importante que la vitesse !",
+      "Appuie sur E pour commencer le jeu."
+    ]
+  },
+
+  "typerace-fin": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
+      "Tu as développé ta vitesse et ta précision de frappe.",
+      "Merci pour ta participation !"
+    ]
+  }
 }
