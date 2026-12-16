@@ -3,7 +3,7 @@
 	"nom": "Narrateur",
 	"lignes": [
 	  "Une nouvelle journée commence",
-      "Aujourd'hui Lucas doit se rendre à l'université",
+	  "Aujourd'hui Lucas doit se rendre à l'université",
 	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
       "Vas dans la cuisine"
 	]
@@ -21,28 +21,28 @@
 	"nom": "Mamie",
 	"lignes": [
 	  "Bonjour Lucas, tu es prêt pour l'université ?",
-      "Si tu es prêt, aide-moi à trier le linge avant de partir",
+	  "Si tu es prêt, aide-moi à trier le linge avant de partir",
       "Appuie sur E pour repondre"
 	]
   },
   
   "cuisine-lucas": {
-    "nom": "Lucas",
+	"nom": "Lucas",
 	"lignes": [
 	  "Bonjour Mamie, je suis prêt pour l'université !",
-      "Je vais t'aider à trier le linge avant de partir",
+	  "Je vais t'aider à trier le linge avant de partir",
       "Appuie sur E pour trier le linge"
 	]
   },
 
 
-    "cuisine-grandmere-fin": {
-        "nom": "Mamie",
-        "lignes": [
-            "Merci Lucas, tu es un bon garçon.",
+	"cuisine-grandmere-fin": {
+		"nom": "Mamie",
+		"lignes": [
+			"Merci Lucas, tu es un bon garçon.",
             "Maintenant, tu peux partir à l'université."
-        ]
-    }
+		]
+	}
 
   "arret_bus_arrivee": {
 	"nom": "Narrateur",
@@ -55,7 +55,7 @@
   "arret_bus_lucas": {
 	"nom": "Lucas",
 	"lignes": [
-        "Oh non ! J'ai raté le bus !",
+		"Oh non ! J'ai raté le bus !",
         "Clique E pour rattraper le bus."
 	]
   },
