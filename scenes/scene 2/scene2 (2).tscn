@@ -1,3 +1,361 @@
 [gd_scene format=3 uid="uid://hybyn68evlx1"]
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_kwm3p"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_gjgbm"]
+sky_material = SubResource("ProceduralSkyMaterial_kwm3p")
+
+[sub_resource type="Environment" id="Environment_l8wkv"]
+background_mode = 2
+sky = SubResource("Sky_gjgbm")
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t2tsk"]
+albedo_color = Color(0.41213226, 0.23917893, 0.13523608, 1)
+metallic = 0.71
+roughness = 0.18
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jjaof"]
+
 [node name="Scene1" type="Node3D" unique_id=1136385969]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1304088623]
+environment = SubResource("Environment_l8wkv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=728444701]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -13.585769, 99.08653, 5.8312244)
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=51667421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07164717, -0.37565613, -304.36392)
+size = Vector3(79.36084, 0.7799072, 672.78766)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1809101215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.051111, -0.3724637, 8.6310215)
+size = Vector3(9.355175, 0.7799072, 17.105104)
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=1960252621]
+transform = Transform3D(-0.0032447989, 0, -0.99984765, 0, 1, 0, 0.18588227, 0, -0.017453544, 11.551569, 4.0569167, 18.907616)
+radius = 0.8933791
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1388267086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5997505, 1.6456716, 18.789402)
+size = Vector3(0.42578125, 3.1489868, 0.39013672)
+
+[node name="Batiment" type="CSGBox3D" parent="." unique_id=232603075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.024845, 5.1299496, 7.8856583)
+size = Vector3(4.5569153, 17.330696, 15.479256)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="Batiment" unique_id=1116400044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0290756, 1.074811, -70.41419)
+size = Vector3(5.94252, 19.480318, 9.136246)
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="Batiment" unique_id=493906293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.694035, 15.469343, -99.666916)
+size = Vector3(5.94252, 48.26938, 15.479744)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="Batiment" unique_id=1213368086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.983055, 15.469343, -99.666916)
+size = Vector3(9.238316, 48.26938, 15.479744)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="Batiment" unique_id=73691191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.754593, 7.3814507, -38.510143)
+size = Vector3(5.94252, 32.093597, 9.136246)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="Batiment" unique_id=2115623374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.89428, 1.4895449, -38.510143)
+size = Vector3(4.5569153, 20.309786, 9.136246)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="Batiment" unique_id=1665868001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.579803, 5.0775642, -67.997055)
+size = Vector3(4.5569153, 27.485825, 9.136246)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1810521386]
+transform = Transform3D(0.9890032, 0.14789435, 0.0004070948, -0.14789167, 0.98895943, 0.009371682, 0.0009834227, -0.009328857, 0.999956, 18.519073, 4.497924, 8.543352)
+size = Vector3(6.7890406, 0.28259683, 12.182359)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=128005717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.480568, 2.0426908, 13.234228)
+size = Vector3(0.32901382, 4.237685, 0.3102436)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=602774212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.891804, 2.3112454, 13.234228)
+size = Vector3(0.32901382, 4.7747946, 0.3102436)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=346533690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.891804, 2.3112454, 3.3753567)
+size = Vector3(0.32901382, 4.7747946, 0.3102436)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=19491636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.946784, 0.16139412, 24.611612)
+size = Vector3(1.817, 0.5, 14.606024)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="." unique_id=1090593675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.946784, 0.16139412, 9.0348215)
+size = Vector3(1.817, 0.5, 11.152239)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="." unique_id=1569655635]
+transform = Transform3D(0.07496145, 0, -0.9971864, 0, 1, 0, 0.9971864, 0, 0.07496145, 16.8097, 0.15626717, 17.590918)
+size = Vector3(1.817, 0.4897461, 11.381191)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="." unique_id=332041286]
+transform = Transform3D(-0.024832278, 0, -0.9996916, 0, 1, 0, 0.9996916, 0, -0.024832278, 16.8097, 0.16139412, -0.6985159)
+size = Vector3(1.817, 0.5, 11.381191)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="." unique_id=623307098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.4363, 0.16139412, 23.7642)
+size = Vector3(1.817, 0.5, 16.300848)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=80755704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.93346, 0.4232297, -320.38525)
+size = Vector3(1.817, 0.5, 640.66174)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="." unique_id=784753901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.073874, 0.23033357, 9.135349)
+size = Vector3(0.9211953, 0.5, 18.091232)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="." unique_id=812098845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.656263, 0.24514437, -320.11792)
+size = Vector3(1.817, 0.5, 640.4353)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1581633019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.480568, 1.9896512, 3.4452858)
+size = Vector3(0.32901382, 4.131606, 0.3102436)
+
+[node name="chaise" type="CSGBox3D" parent="." unique_id=2089279420]
+transform = Transform3D(-0.02815944, 0, -0.99960345, 0, 1, 0, 0.99960345, 0, -0.02815944, 18.573406, 1.2219579, 8.721073)
+use_collision = true
+size = Vector3(6.246002, 0.30371094, 1.0888672)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="chaise" unique_id=1105598081]
+transform = Transform3D(0.9999906, 0, 1.6391277e-07, 0, 1, 0, -1.6391277e-07, 0, 0.9999906, 0.04436207, 0.4018407, -0.52748966)
+size = Vector3(4.851715, 1.1187744, 0.11791992)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="chaise" unique_id=295035560]
+transform = Transform3D(0.9999977, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999977, -2.5854282, -0.61017656, -0.18686104)
+size = Vector3(0.21264648, 0.8959961, 0.38378906)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="chaise" unique_id=254337016]
+transform = Transform3D(0.9999978, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999978, 2.3569784, -0.60822344, 0.17034626)
+size = Vector3(0.21264648, 0.89990234, 0.38378906)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="Ligne Route" type="CSGBox3D" parent="." unique_id=2074764955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027593613, -0.050001383, 26.8976)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route2" type="CSGBox3D" parent="Ligne Route" unique_id=1023418519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11.949999)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route3" type="CSGBox3D" parent="Ligne Route" unique_id=1301157795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -23.594017)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route4" type="CSGBox3D" parent="Ligne Route" unique_id=585592990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35.35477)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route5" type="CSGBox3D" parent="Ligne Route" unique_id=569986764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -49.92873)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route6" type="CSGBox3D" parent="Ligne Route" unique_id=1943700261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -65.89837)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route7" type="CSGBox3D" parent="Ligne Route" unique_id=1584995025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -83.55947)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route8" type="CSGBox3D" parent="Ligne Route" unique_id=1629311124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -98.82352)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route9" type="CSGBox3D" parent="Ligne Route" unique_id=533684929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -115.20693)
+size = Vector3(0.727417, 0.14404297, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route10" type="CSGBox3D" parent="Ligne Route" unique_id=51217852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -131.80803)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route11" type="CSGBox3D" parent="Ligne Route" unique_id=729520614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -147.56291)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route12" type="CSGBox3D" parent="Ligne Route" unique_id=1091434390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -163.0836)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route13" type="CSGBox3D" parent="Ligne Route" unique_id=1528683607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -179.248)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route14" type="CSGBox3D" parent="Ligne Route" unique_id=392656096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -195.42662)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route15" type="CSGBox3D" parent="Ligne Route" unique_id=169711441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -211.5009)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route16" type="CSGBox3D" parent="Ligne Route" unique_id=1103780603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -226.90363)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route17" type="CSGBox3D" parent="Ligne Route" unique_id=1784940517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -242.82207)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route18" type="CSGBox3D" parent="Ligne Route" unique_id=70885225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -258.9465)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route19" type="CSGBox3D" parent="Ligne Route" unique_id=1707665465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -275.05792)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route20" type="CSGBox3D" parent="Ligne Route" unique_id=1851810718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -290.81146)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route21" type="CSGBox3D" parent="Ligne Route" unique_id=1970414199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -306.95712)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route22" type="CSGBox3D" parent="Ligne Route" unique_id=1940853042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -323.23645)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route23" type="CSGBox3D" parent="Ligne Route" unique_id=484603104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -339.10822)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route24" type="CSGBox3D" parent="Ligne Route" unique_id=1627062872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -354.8934)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route25" type="CSGBox3D" parent="Ligne Route" unique_id=458566749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -370.6548)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route26" type="CSGBox3D" parent="Ligne Route" unique_id=1213958874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -386.916)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route27" type="CSGBox3D" parent="Ligne Route" unique_id=150335488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -402.71265)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route28" type="CSGBox3D" parent="Ligne Route" unique_id=957495389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -418.4836)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route29" type="CSGBox3D" parent="Ligne Route" unique_id=330128277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -434.5314)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route30" type="CSGBox3D" parent="Ligne Route" unique_id=836236396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -450.14993)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route31" type="CSGBox3D" parent="Ligne Route" unique_id=256340082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -466.47076)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route32" type="CSGBox3D" parent="Ligne Route" unique_id=1377943925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -482.71368)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route33" type="CSGBox3D" parent="Ligne Route" unique_id=1442359206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -498.86026)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route34" type="CSGBox3D" parent="Ligne Route" unique_id=938394198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -514.57544)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route35" type="CSGBox3D" parent="Ligne Route" unique_id=1473857129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -530.58386)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route36" type="CSGBox3D" parent="Ligne Route" unique_id=1373544249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -546.9751)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route37" type="CSGBox3D" parent="Ligne Route" unique_id=437654052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -562.67236)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route38" type="CSGBox3D" parent="Ligne Route" unique_id=1295667598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -578.22894)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route39" type="CSGBox3D" parent="Ligne Route" unique_id=583197543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -594.32764)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route40" type="CSGBox3D" parent="Ligne Route" unique_id=309916692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -610.45557)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route41" type="CSGBox3D" parent="Ligne Route" unique_id=437776992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -626.66327)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route42" type="CSGBox3D" parent="Ligne Route" unique_id=704525835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -643.04474)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
+
+[node name="Ligne Route43" type="CSGBox3D" parent="Ligne Route" unique_id=755033240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03338623, -658.7242)
+size = Vector3(0.727417, 0.21081543, 4.703186)
+material = SubResource("StandardMaterial3D_jjaof")
