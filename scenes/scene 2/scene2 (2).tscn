@@ -29,8 +29,8 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=51667421]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07164717, -0.37565613, -304.36392)
-size = Vector3(79.36084, 0.7799072, 672.78766)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07164717, -0.37565613, -304.33505)
+size = Vector3(79.36084, 0.7799072, 672.8454)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1809101215]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.051111, -0.3724637, 8.6310215)
@@ -60,6 +60,26 @@ size = Vector3(5.94252, 48.26938, 15.479744)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.983055, 15.469343, -99.666916)
 size = Vector3(9.238316, 48.26938, 15.479744)
 
+[node name="CSGBox3D23" type="CSGBox3D" parent="Batiment" unique_id=1142461875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.238213, 11.266684, -148.1813)
+size = Vector3(9.238316, 39.86406, 15.479744)
+
+[node name="CSGBox3D28" type="CSGBox3D" parent="Batiment" unique_id=1684872044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9044495, 11.266684, -148.1813)
+size = Vector3(9.238316, 39.86406, 15.479744)
+
+[node name="CSGBox3D25" type="CSGBox3D" parent="Batiment" unique_id=583374838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.238213, 25.5973, -233.7045)
+size = Vector3(9.238316, 68.52529, 15.479744)
+
+[node name="CSGBox3D30" type="CSGBox3D" parent="Batiment" unique_id=23862266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.238213, 25.5973, -281.97397)
+size = Vector3(9.238316, 68.52529, 15.479744)
+
+[node name="CSGBox3D31" type="CSGBox3D" parent="Batiment" unique_id=1076022659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.844196, 25.5973, -281.97397)
+size = Vector3(9.238316, 68.52529, 15.479744)
+
 [node name="CSGBox3D20" type="CSGBox3D" parent="Batiment" unique_id=73691191]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.754593, 7.3814507, -38.510143)
 size = Vector3(5.94252, 32.093597, 9.136246)
@@ -68,7 +88,27 @@ size = Vector3(5.94252, 32.093597, 9.136246)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.89428, 1.4895449, -38.510143)
 size = Vector3(4.5569153, 20.309786, 9.136246)
 
+[node name="CSGBox3D26" type="CSGBox3D" parent="Batiment" unique_id=1882973066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.554115, 1.4895449, -185.5683)
+size = Vector3(4.5569153, 20.309786, 9.136246)
+
+[node name="CSGBox3D27" type="CSGBox3D" parent="Batiment" unique_id=484449649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.554115, 8.771046, -210.14276)
+size = Vector3(4.5569153, 34.872787, 9.136246)
+
+[node name="CSGBox3D29" type="CSGBox3D" parent="Batiment" unique_id=1724488710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.084381, 8.771046, -189.552)
+size = Vector3(15.110977, 34.872787, 9.136246)
+
 [node name="CSGBox3D18" type="CSGBox3D" parent="Batiment" unique_id=1665868001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.579803, 5.0775642, -67.997055)
+size = Vector3(4.5569153, 27.485825, 9.136246)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="Batiment" unique_id=1043397825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.579803, 5.0775642, -67.997055)
+size = Vector3(4.5569153, 27.485825, 9.136246)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="Batiment" unique_id=1780550401]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.579803, 5.0775642, -67.997055)
 size = Vector3(4.5569153, 27.485825, 9.136246)
 
@@ -141,6 +181,63 @@ size = Vector3(0.21264648, 0.8959961, 0.38378906)
 material = SubResource("StandardMaterial3D_t2tsk")
 
 [node name="CSGBox3D5" type="CSGBox3D" parent="chaise" unique_id=254337016]
+transform = Transform3D(0.9999978, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999978, 2.3569784, -0.60822344, 0.17034626)
+size = Vector3(0.21264648, 0.89990234, 0.38378906)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="." unique_id=1662457638]
+transform = Transform3D(-0.98900366, -0.14788775, -0.0011169869, -0.1478917, 0.98895943, 0.009371682, -0.00028130633, 0.009433848, -0.9999555, -18.981886, 4.497924, -214.7051)
+size = Vector3(6.7890406, 0.28259683, 12.182359)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="." unique_id=1098613305]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -20.94671, 2.0426908, -219.39458)
+size = Vector3(0.32901382, 4.237685, 0.3102436)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="." unique_id=2038966501]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -17.357948, 2.3112454, -219.39713)
+size = Vector3(0.32901382, 4.7747946, 0.3102436)
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="." unique_id=1738734185]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -17.350948, 2.3112454, -209.53825)
+size = Vector3(0.32901382, 4.7747946, 0.3102436)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="." unique_id=45911640]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -12.409947, 0.16139412, -215.20123)
+size = Vector3(1.817, 0.5, 11.152239)
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="." unique_id=1844912619]
+transform = Transform3D(-0.07566936, 0, 0.99713296, 0, 1, 0, -0.99713296, 0, -0.07566936, -17.278936, 0.15626717, -223.75388)
+size = Vector3(1.817, 0.4897461, 11.381191)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="." unique_id=432101226]
+transform = Transform3D(0.02412257, 0, 0.999709, 0, 1, 0, -0.999709, 0, 0.02412257, -17.265953, 0.16139412, -205.46445)
+size = Vector3(1.817, 0.5, 11.381191)
+
+[node name="CSGBox3D25" type="CSGBox3D" parent="." unique_id=558987004]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -22.537106, 0.23033357, -215.29457)
+size = Vector3(0.9211953, 0.5, 18.091232)
+
+[node name="CSGBox3D26" type="CSGBox3D" parent="." unique_id=1262077449]
+transform = Transform3D(-0.99999976, 0, -0.00070992304, 0, 1, 0, 0.00070992304, 0, -0.99999976, -20.939762, 1.9896512, -209.60564)
+size = Vector3(0.32901382, 4.131606, 0.3102436)
+
+[node name="chaise2" type="CSGBox3D" parent="." unique_id=128184669]
+transform = Transform3D(0.02744979, 0, 0.9996232, 0, 1, 0, -0.9996232, 0, 0.02744979, -19.036346, 1.2219579, -214.29356)
+use_collision = true
+size = Vector3(6.246002, 0.30371094, 1.0888672)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="chaise2" unique_id=2144544075]
+transform = Transform3D(0.9999906, 0, 1.6391277e-07, 0, 1, 0, -1.6391277e-07, 0, 0.9999906, 0.04436207, 0.4018407, -0.52748966)
+size = Vector3(4.851715, 1.1187744, 0.11791992)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="chaise2" unique_id=1162686486]
+transform = Transform3D(0.9999977, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999977, -2.5854282, -0.61017656, -0.18686104)
+size = Vector3(0.21264648, 0.8959961, 0.38378906)
+material = SubResource("StandardMaterial3D_t2tsk")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="chaise2" unique_id=1095405317]
 transform = Transform3D(0.9999978, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999978, 2.3569784, -0.60822344, 0.17034626)
 size = Vector3(0.21264648, 0.89990234, 0.38378906)
 material = SubResource("StandardMaterial3D_t2tsk")
