@@ -21,17 +21,43 @@
 	"nom": "Mamie",
 	"lignes": [
 	  "Bonjour Lucas, tu es prêt pour l'université ?",
-      "Si tu es prêt, aide-moi à ranger le linge avant de partir",
-      "Appuie sur E pour ranger le linge"
+      "Si tu es prêt, aide-moi à trier le linge avant de partir",
+      "Appuie sur E pour repondre"
 	]
   },
+  
+  "cuisine-lucas": {
+    "nom": "Lucas",
+	"lignes": [
+	  "Bonjour Mamie, je suis prêt pour l'université !",
+      "Je vais t'aider à trier le linge avant de partir",
+      "Appuie sur E pour trier le linge"
+	]
+  },
+
 
     "cuisine-grandmere-fin": {
         "nom": "Mamie",
         "lignes": [
-            "Merci Lucas, tu es très gentil.",
-            "Maintenant, tu peux aller à l'université."
+            "Merci Lucas, tu es un bon garçon.",
+            "Maintenant, tu peux partir à l'université."
         ]
     }
+
+  "arret_bus_arrivee": {
+	"nom": "Narrateur",
+	"lignes": [
+        "Maintenant, tu peux partir à l'université."
+        "Vas sur l'arrêt de bus pour prendre le bus."
+	]
+  },
+
+  "arret_bus_lucas": {
+	"nom": "Lucas",
+	"lignes": [
+        "Oh non ! J'ai raté le bus !",
+        "Clique E pour rattraper le bus."
+	]
+  },
 
 }
