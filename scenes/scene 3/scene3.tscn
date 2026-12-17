@@ -473,7 +473,7 @@ transform = Transform3D(0.7899348, 0, 0.61319077, 0, 1, 0, -0.61319077, 0, 0.789
 transform = Transform3D(0.7908157, 0, -0.6120543, 0, 1, 0, 0.6120543, 0, 0.7908157, 9.403574, 3.1975503, 2.4285955)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=705379001]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.469511, 2.1941543)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.459652, 2.1941543)
 light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
 light_energy = 5.436
 light_indirect_energy = 2.109
