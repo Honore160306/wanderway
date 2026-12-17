@@ -10,6 +10,13 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity.y -= GRAVITE * delta
 
+	# Le gestionnaire de dialogue bloque temporairement les commandes du joueur.
+	if DialogueManager.is_dialogue_active:
+		velocity.x = 0.0
+		velocity.z = 0.0
+		move_and_slide()
+		return
+
 	# Saut
 	if Input.is_action_just_pressed("space") and is_on_floor():
 		velocity.y = JUMP_VELOCITY

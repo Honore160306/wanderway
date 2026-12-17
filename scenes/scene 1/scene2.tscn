@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_76mo5"]
 [ext_resource type="Script" uid="uid://gn0hkdx6qscu" path="res://scenes/scene 1/area_3d_2.gd" id="2_8qnfi"]
+[ext_resource type="PackedScene" uid="uid://dv5dftrsr4tnq" path="res://scenes/scene 1/Idle.fbx" id="3_bebe"]
+[ext_resource type="Script" uid="uid://6mn7335c0bp7" path="res://scenes/scene 1/bebe.gd" id="4_bebe_script"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2v6he"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -40,21 +42,16 @@ material = SubResource("StandardMaterial3D_5n27b")
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fcq8d"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v0qsb"]
-height = 3.9345703
+[sub_resource type="CapsuleShape3D" id="BebeBodyShape"]
+height = 2.7268066
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_76mo5"]
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_76mo5"]
+[sub_resource type="SphereShape3D" id="BebeDialogueShape"]
+radius = 2.5
 
 [node name="Scene1" type="Node3D" unique_id=1136385969]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1302022498]
 environment = SubResource("Environment_1resx")
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1621308925]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 19.202196, 0)
-shadow_enabled = true
 
 [node name="environnement" type="Node3D" parent="." unique_id=45669186]
 
@@ -145,9 +142,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2522473, 7.4920406, -4.8561
 script = ExtResource("1_76mo5")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="player2" unique_id=1324036316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41824245, -2.2429857, 1.9669113)
 mesh = SubResource("CapsuleMesh_8qnfi")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player2" unique_id=681633152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38365102, -2.1651883, 1.8375363)
+visible = false
 shape = SubResource("CapsuleShape3D_fcq8d")
 
 [node name="Camera3D" type="Camera3D" parent="player2" unique_id=1151389592]
@@ -161,20 +161,24 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.3665185, -7.491415)
 script = ExtResource("1_76mo5")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=244210517]
-shape = SubResource("CapsuleShape3D_v0qsb")
-
 [node name="Camera3D" type="Camera3D" parent="player" unique_id=1486717926]
-transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 0, 3.1429539, 2.9773917)
+transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 1.6039121, 1.9804497, 6.1094885)
 
-[node name="Node3D" type="Node3D" parent="." unique_id=268033569]
+[node name="Bebed" type="StaticBody3D" parent="." unique_id=268033569]
 transform = Transform3D(0.92608285, 0, 0, 0, 0.92608285, 0, 0, 0, 0.92608285, -13.83338, 2.8684936, -4.938636)
+script = ExtResource("4_bebe_script")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D" unique_id=598040518]
-mesh = SubResource("CapsuleMesh_76mo5")
+[node name="BebeModele" parent="Bebed" unique_id=1381424608 instance=ExtResource("3_bebe")]
+transform = Transform3D(-0.019299403, 0, 1.3666965, 0, 1.3668326, 0, -1.3666965, 0, -0.019299403, 0, -0.80659986, 1.3078051)
 
-[node name="Area3D2" type="Area3D" parent="Node3D" unique_id=799147110]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bebed" unique_id=1689074377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08892059, 0.28279614, 1.4437029)
+shape = SubResource("BebeBodyShape")
+
+[node name="ZoneDialogue" type="Area3D" parent="Bebed" unique_id=799147110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 script = ExtResource("2_8qnfi")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Area3D2" unique_id=158871080]
-shape = SubResource("CapsuleShape3D_76mo5")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bebed/ZoneDialogue" unique_id=158871080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0548344, -1.1542549, 1.0970793)
+shape = SubResource("BebeDialogueShape")
