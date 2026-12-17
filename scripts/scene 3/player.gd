@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-const SPEED = 20.0
+const SPEED = 16.0
 const JUMP_VELOCITY = 15.0
 const GRAVITE = 30.0
 
