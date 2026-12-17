@@ -1286,9 +1286,6 @@ material_override = SubResource("StandardMaterial3D_o72ex")
 use_collision = true
 size = Vector3(79.36084, 0.7799072, 690.70056)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Flowers_01/Sol" unique_id=1910678281]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 312.33545)
-
 [node name="Flowers_164" parent="Flowers_01" unique_id=1973168213 instance=ExtResource("1_megte")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -30.37172, -3.257698, -174.21922)
 
