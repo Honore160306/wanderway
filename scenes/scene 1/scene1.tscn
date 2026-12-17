@@ -12,6 +12,9 @@ sky_material = SubResource("ProceduralSkyMaterial_5n27b")
 [sub_resource type="Environment" id="Environment_h5h5c"]
 background_mode = 2
 sky = SubResource("Sky_v17w6")
+ambient_light_source = 2
+ambient_light_color = Color(0.76, 0.82, 0.9, 1)
+ambient_light_energy = 0.55
 glow_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fidrb"]
@@ -23,14 +26,20 @@ material = SubResource("StandardMaterial3D_fidrb")
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mshy8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0tytd"]
-albedo_color = Color(0.972236, 0.788065, 0.60257185, 1)
-metallic = 0.33
-roughness = 0.54
+albedo_color = Color(0.62, 0.46, 0.31, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="BedroomAccentMaterial"]
+albedo_color = Color(0.94, 0.77, 0.62, 1)
+roughness = 0.94
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wgv2n"]
-albedo_color = Color(0.972549, 0.7882353, 0.6039216, 1)
-metallic = 0.65
-roughness = 0.35
+albedo_color = Color(0.53, 0.37, 0.25, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="BedroomWallMaterial"]
+albedo_color = Color(0.72, 0.82, 0.88, 1)
+roughness = 0.94
 
 [sub_resource type="GDScript" id="GDScript_1resx"]
 script/source = "extends Area3D
@@ -429,7 +438,67 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_uvd82")
 
-[node name="Scene1" type="Node3D" unique_id=1136385969]
+[sub_resource type="StandardMaterial3D" id="BedroomRugMaterial"]
+albedo_color = Color(0.12, 0.3, 0.38, 1)
+
+[sub_resource type="BoxMesh" id="BedroomUnitBox"]
+
+[sub_resource type="StandardMaterial3D" id="BedroomRugAccentMaterial"]
+albedo_color = Color(0.87, 0.64, 0.4, 1)
+roughness = 0.96
+
+[sub_resource type="StandardMaterial3D" id="BedroomDeskMaterial"]
+albedo_color = Color(0.57, 0.37, 0.22, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="BedroomWoodMaterial"]
+albedo_color = Color(0.36, 0.22, 0.13, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="BedroomScreenMaterial"]
+albedo_color = Color(0.08, 0.18, 0.27, 1)
+metallic = 0.12
+roughness = 0.28
+
+[sub_resource type="StandardMaterial3D" id="BedroomPosterMaterial"]
+albedo_color = Color(0.2, 0.42, 0.55, 1)
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="BedroomUnitCylinder"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+
+[sub_resource type="StandardMaterial3D" id="BedroomFabricMaterial"]
+albedo_color = Color(0.22, 0.48, 0.66, 1)
+roughness = 0.98
+
+[sub_resource type="StandardMaterial3D" id="BedroomBookRedMaterial"]
+albedo_color = Color(0.73, 0.25, 0.22, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="BedroomBookGreenMaterial"]
+albedo_color = Color(0.28, 0.48, 0.34, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="BedroomBookYellowMaterial"]
+albedo_color = Color(0.89, 0.68, 0.31, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="BedroomGlassMaterial"]
+transparency = 1
+albedo_color = Color(0.31, 0.59, 0.75, 0.72)
+roughness = 0.18
+
+[sub_resource type="StandardMaterial3D" id="BedroomCurtainMaterial"]
+albedo_color = Color(0.88, 0.58, 0.39, 1)
+roughness = 0.98
+
+[sub_resource type="SphereMesh" id="BedroomUnitSphere"]
+radius = 1.0
+height = 2.0
+
+[node name="Scene2" type="Node3D" unique_id=1136385969]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1318266872]
 environment = SubResource("Environment_h5h5c")
@@ -438,6 +507,8 @@ environment = SubResource("Environment_h5h5c")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=506619894]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 19.202196, 0)
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 0.55
 shadow_enabled = true
 
 [node name="player" type="CharacterBody3D" parent="." unique_id=2079298841]
@@ -466,10 +537,10 @@ material = SubResource("StandardMaterial3D_0tytd")
 [node name="CSGBox3D" type="CSGBox3D" parent="environnement/CSG/CSGBox3D" unique_id=1942806385]
 transform = Transform3D(0.94803786, 0, 0, 0, 1.039704, 0, 0, 0, 0.7772843, 3.509846, 3.9576185, -1.9085209)
 size = Vector3(0.31585985, 9.342285, 3.9439697)
+material = SubResource("BedroomAccentMaterial")
 
 [node name="CSGBox3D7" type="CSGBox3D" parent="environnement/CSG" unique_id=1115596393]
 transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, -0.087890625, 6.962152, -0.041280746)
-visible = false
 use_collision = true
 size = Vector3(34.11499, 0.2626953, 46.73877)
 
@@ -483,6 +554,7 @@ material = SubResource("StandardMaterial3D_wgv2n")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -0.5354394, 0, 1, -2.3404798e-08, -0.5041809, 4.0001545, 23.276316)
 use_collision = true
 size = Vector3(33.28241, 0.2626953, 11.125305)
+material = SubResource("BedroomWallMaterial")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="environnement/CSG/CSGBox3D5" unique_id=1010694811]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.427824, 0, 0.38223267)
@@ -493,6 +565,7 @@ size = Vector3(6.711853, 1, 8.561096)
 transform = Transform3D(-4.371139e-08, 1, -2.3404798e-08, 0, -4.371139e-08, -0.5354394, -1, -4.371139e-08, 1.0230562e-15, 15.976269, 4.1471243, 11.825432)
 use_collision = true
 size = Vector3(23.168243, 0.2626953, 11.209595)
+material = SubResource("BedroomWallMaterial")
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="environnement/CSG/CSGBox3D3" unique_id=1623324217]
 transform = Transform3D(-4.371139e-08, 0, -1, 1, -2.7712554e-08, -4.371139e-08, -4.371139e-08, -0.63398933, 1.9106859e-15, 12.04664, -0.43710327, -0.86894083)
@@ -508,6 +581,7 @@ size = Vector3(2.8085938, 6.160034, 18.631828)
 transform = Transform3D(-4.371139e-08, 1, -2.3404798e-08, 0, -4.371139e-08, -0.5354394, -1, -4.371139e-08, 1.0230562e-15, -17.127155, 4.0227203, 11.339836)
 use_collision = true
 size = Vector3(24.139435, 0.2626953, 11.209595)
+material = SubResource("BedroomWallMaterial")
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="environnement/CSG/CSGBox3D4" unique_id=1613625816]
 transform = Transform3D(-4.371139e-08, 0, -1, 1, -4.371139e-08, -4.371139e-08, -4.371139e-08, -1, 1.910686e-15, 13.751533, -0.5010567, -2.349196)
@@ -524,6 +598,7 @@ size = Vector3(2.8085938, 2.9805298, 18.631828)
 [node name="Mure" type="CSGBox3D" parent="environnement/decort" unique_id=1051154362]
 transform = Transform3D(-0.001899066, 1.0083607, -0.028776893, -1.0076598, -0.00054577534, 0.047375385, 0.047340445, 0.028834352, 1.0072491, -0.48331553, 4.354409, 0.1059667)
 size = Vector3(5.1884766, 33.00049, 0.84558105)
+material = SubResource("BedroomAccentMaterial")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="environnement/decort/Mure" unique_id=280971423]
 transform = Transform3D(1.2197994, 9.679293e-09, -1.4609402e-07, -1.2805685e-08, 0.9219981, -1.08649445e-08, 6.295741e-07, 3.5390247e-08, 0.28305706, 0.8830192, 0.9132983, -0.14474304)
@@ -548,12 +623,10 @@ mesh = SubResource("ArrayMesh_xj4ur")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=1591841941]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2786608, 9.596369, 6.557709)
-light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
-light_energy = 5.436
-light_indirect_energy = 2.109
-light_volumetric_fog_energy = 2.267
+light_color = Color(1, 0.82, 0.65, 1)
+light_energy = 1.6
 light_size = 0.188
-light_specular = 0.975
+light_specular = 0.7
 shadow_enabled = true
 omni_range = 8.111697
 
@@ -566,3 +639,271 @@ shape = SubResource("CapsuleShape3D_cmq7j")
 [node name="Bed_Single" type="MeshInstance3D" parent="." unique_id=1381317945]
 transform = Transform3D(0.012657469, 0, 2.2156463, 0, 2.2156825, 0, -2.2156463, 0, 0.012657469, -11.983234, 1.7962523, 18.711565)
 mesh = SubResource("ArrayMesh_0tytd")
+
+[node name="BedroomDecor" type="Node3D" parent="." unique_id=1973571388]
+
+[node name="AreaRug" type="MeshInstance3D" parent="BedroomDecor" unique_id=621394339]
+transform = Transform3D(11, 0, 0, 0, 0.08, 0, 0, 0, 7.5, -3.5, 1.82, 10.5)
+material_override = SubResource("BedroomRugMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="RugBorder" type="MeshInstance3D" parent="BedroomDecor" unique_id=1231686457]
+transform = Transform3D(9.8, 0, 0, 0, 0.025, 0, 0, 0, 6.3, -3.5, 1.87, 10.5)
+material_override = SubResource("BedroomRugAccentMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="RugCenter" type="MeshInstance3D" parent="BedroomDecor" unique_id=825502233]
+transform = Transform3D(9.35, 0, 0, 0, 0.025, 0, 0, 0, 5.85, -3.5, 1.89, 10.5)
+material_override = SubResource("BedroomRugMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskTop" type="MeshInstance3D" parent="BedroomDecor" unique_id=137361679]
+transform = Transform3D(8.5, 0, 0, 0, 0.25, 0, 0, 0, 3, 4.5, 3.05, 18.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskLegFrontLeft" type="MeshInstance3D" parent="BedroomDecor" unique_id=702337491]
+transform = Transform3D(0.18, 0, 0, 0, 1.25, 0, 0, 0, 0.18, 0.65, 2.4, 16.95)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskLegFrontRight" type="MeshInstance3D" parent="BedroomDecor" unique_id=232412397]
+transform = Transform3D(0.18, 0, 0, 0, 1.25, 0, 0, 0, 0.18, 8.35, 2.4, 16.95)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskLegBackLeft" type="MeshInstance3D" parent="BedroomDecor" unique_id=2121690463]
+transform = Transform3D(0.18, 0, 0, 0, 1.25, 0, 0, 0, 0.18, 0.65, 2.4, 19.45)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskLegBackRight" type="MeshInstance3D" parent="BedroomDecor" unique_id=1220873002]
+transform = Transform3D(0.18, 0, 0, 0, 1.25, 0, 0, 0, 0.18, 8.35, 2.4, 19.45)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskDrawerUnit" type="MeshInstance3D" parent="BedroomDecor" unique_id=335552452]
+transform = Transform3D(1.45, 0, 0, 0, 1.05, 0, 0, 0, 2.35, 1.7, 2.35, 18.2)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskDrawerUpper" type="MeshInstance3D" parent="BedroomDecor" unique_id=1290076590]
+transform = Transform3D(1.2, 0, 0, 0, 0.035, 0, 0, 0, 0.04, 1.7, 2.58, 16.99)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskDrawerLower" type="MeshInstance3D" parent="BedroomDecor" unique_id=402048886]
+transform = Transform3D(1.2, 0, 0, 0, 0.035, 0, 0, 0, 0.04, 1.7, 2.13, 16.99)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="MonitorCase" type="MeshInstance3D" parent="BedroomDecor" unique_id=368503577]
+transform = Transform3D(2.35, 0, 0, 0, 1.55, 0, 0, 0, 0.18, 5.8, 4.02, 19.28)
+material_override = SubResource("BedroomScreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="MonitorScreen" type="MeshInstance3D" parent="BedroomDecor" unique_id=2043997443]
+transform = Transform3D(2.12, 0, 0, 0, 1.32, 0, 0, 0, 0.035, 5.8, 4.02, 19.17)
+material_override = SubResource("BedroomPosterMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="MonitorStand" type="MeshInstance3D" parent="BedroomDecor" unique_id=345653788]
+transform = Transform3D(0.17, 0, 0, 0, 0.7, 0, 0, 0, 0.15, 5.8, 3.43, 19.28)
+material_override = SubResource("BedroomScreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="MonitorBase" type="MeshInstance3D" parent="BedroomDecor" unique_id=1508202077]
+transform = Transform3D(0.85, 0, 0, 0, 0.1, 0, 0, 0, 0.5, 5.8, 3.2, 19.28)
+material_override = SubResource("BedroomScreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="Keyboard" type="MeshInstance3D" parent="BedroomDecor" unique_id=748928016]
+transform = Transform3D(1.8, 0, 0, 0, 0.07, 0, 0, 0, 0.52, 5.8, 3.2, 18.15)
+material_override = SubResource("BedroomScreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="Mouse" type="MeshInstance3D" parent="BedroomDecor" unique_id=1282356196]
+transform = Transform3D(0.32, 0, 0, 0, 0.09, 0, 0, 0, 0.42, 7.05, 3.23, 18.15)
+material_override = SubResource("BedroomScreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="DeskLampBase" type="MeshInstance3D" parent="BedroomDecor" unique_id=1282225032]
+transform = Transform3D(0.36, 0, 0, 0, 0.1, 0, 0, 0, 0.36, 1.1, 3.22, 18.1)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="DeskLampStem" type="MeshInstance3D" parent="BedroomDecor" unique_id=1788704006]
+transform = Transform3D(0.08, 0, 0, 0, 0.72, 0, 0, 0, 0.08, 1.1, 3.62, 18.1)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="DeskLampShade" type="MeshInstance3D" parent="BedroomDecor" unique_id=1453849185]
+transform = Transform3D(0.42, 0, 0, 0, 0.35, 0, 0, 0, 0.42, 1.1, 4.02, 18.1)
+material_override = SubResource("BedroomAccentMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="DeskLampLight" type="OmniLight3D" parent="BedroomDecor" unique_id=102469959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 4.05, 18.1)
+light_color = Color(1, 0.78, 0.52, 1)
+light_energy = 0.8
+omni_range = 4.5
+
+[node name="StudyChairSeat" type="MeshInstance3D" parent="BedroomDecor" unique_id=1417583324]
+transform = Transform3D(1.15, 0, 0, 0, 0.2, 0, 0, 0, 1.15, 5.8, 2.55, 14.8)
+material_override = SubResource("BedroomFabricMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="StudyChairBack" type="MeshInstance3D" parent="BedroomDecor" unique_id=1532999957]
+transform = Transform3D(1.15, 0, 0, 0, 1.25, 0, 0, 0, 0.18, 5.8, 3.18, 14.18)
+material_override = SubResource("BedroomFabricMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="StudyChairPost" type="MeshInstance3D" parent="BedroomDecor" unique_id=1040906576]
+transform = Transform3D(0.16, 0, 0, 0, 0.62, 0, 0, 0, 0.16, 5.8, 2.18, 14.8)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="StudyChairFootLeft" type="MeshInstance3D" parent="BedroomDecor" unique_id=1256536330]
+transform = Transform3D(1.05, 0, 0, 0, 0.08, 0, 0, 0, 0.12, 5.35, 1.9, 14.8)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="StudyChairFootRight" type="MeshInstance3D" parent="BedroomDecor" unique_id=1440848828]
+transform = Transform3D(0.12, 0, 0, 0, 0.08, 0, 0, 0, 1.05, 5.8, 1.9, 14.35)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfBack" type="MeshInstance3D" parent="BedroomDecor" unique_id=151742620]
+transform = Transform3D(0.16, 0, 0, 0, 4.3, 0, 0, 0, 3.5, 14.55, 4, 12.2)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfSideNear" type="MeshInstance3D" parent="BedroomDecor" unique_id=319246939]
+transform = Transform3D(2.2, 0, 0, 0, 4.3, 0, 0, 0, 0.16, 13.45, 4, 10.47)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfSideFar" type="MeshInstance3D" parent="BedroomDecor" unique_id=827823120]
+transform = Transform3D(2.2, 0, 0, 0, 4.3, 0, 0, 0, 0.16, 13.45, 4, 13.93)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfTop" type="MeshInstance3D" parent="BedroomDecor" unique_id=707998910]
+transform = Transform3D(2.2, 0, 0, 0, 0.16, 0, 0, 0, 3.5, 13.45, 6.08, 12.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfShelfOne" type="MeshInstance3D" parent="BedroomDecor" unique_id=1069248637]
+transform = Transform3D(2.2, 0, 0, 0, 0.12, 0, 0, 0, 3.5, 13.45, 2.55, 12.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfShelfTwo" type="MeshInstance3D" parent="BedroomDecor" unique_id=457923297]
+transform = Transform3D(2.2, 0, 0, 0, 0.12, 0, 0, 0, 3.5, 13.45, 3.55, 12.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfShelfThree" type="MeshInstance3D" parent="BedroomDecor" unique_id=1534392639]
+transform = Transform3D(2.2, 0, 0, 0, 0.12, 0, 0, 0, 3.5, 13.45, 4.55, 12.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfShelfFour" type="MeshInstance3D" parent="BedroomDecor" unique_id=2548013]
+transform = Transform3D(2.2, 0, 0, 0, 0.12, 0, 0, 0, 3.5, 13.45, 5.55, 12.2)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfBookRed" type="MeshInstance3D" parent="BedroomDecor" unique_id=2060130917]
+transform = Transform3D(0.28, 0, 0, 0, 0.82, 0, 0, 0, 0.32, 12.8, 3.02, 11.2)
+material_override = SubResource("BedroomBookRedMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfBookGreen" type="MeshInstance3D" parent="BedroomDecor" unique_id=642264341]
+transform = Transform3D(0.26, 0, 0, 0, 0.78, 0, 0, 0, 0.34, 13.15, 3.04, 11.25)
+material_override = SubResource("BedroomBookGreenMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfBookYellow" type="MeshInstance3D" parent="BedroomDecor" unique_id=1372467731]
+transform = Transform3D(0.3, 0, 0, 0, 0.8, 0, 0, 0, 0.38, 12.55, 4.02, 11.15)
+material_override = SubResource("BedroomBookYellowMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="BookshelfBookRedTwo" type="MeshInstance3D" parent="BedroomDecor" unique_id=1064958060]
+transform = Transform3D(0.26, 0, 0, 0, 0.76, 0, 0, 0, 0.32, 13.2, 4.02, 11.25)
+material_override = SubResource("BedroomBookRedMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowGlass" type="MeshInstance3D" parent="BedroomDecor" unique_id=326695100]
+transform = Transform3D(6.8, 0, 0, 0, 3.35, 0, 0, 0, 0.04, 4.5, 4.7, 23.02)
+material_override = SubResource("BedroomGlassMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowFrameTop" type="MeshInstance3D" parent="BedroomDecor" unique_id=2107622436]
+transform = Transform3D(7.4, 0, 0, 0, 0.18, 0, 0, 0, 0.25, 4.5, 6.45, 23.12)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowFrameBottom" type="MeshInstance3D" parent="BedroomDecor" unique_id=67327287]
+transform = Transform3D(7.4, 0, 0, 0, 0.18, 0, 0, 0, 0.25, 4.5, 2.95, 23.12)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowFrameLeft" type="MeshInstance3D" parent="BedroomDecor" unique_id=296685917]
+transform = Transform3D(0.18, 0, 0, 0, 3.5, 0, 0, 0, 0.25, 0.8, 4.7, 23.12)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowFrameRight" type="MeshInstance3D" parent="BedroomDecor" unique_id=2247185]
+transform = Transform3D(0.18, 0, 0, 0, 3.5, 0, 0, 0, 0.25, 8.2, 4.7, 23.12)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowMullionVertical" type="MeshInstance3D" parent="BedroomDecor" unique_id=150603779]
+transform = Transform3D(0.12, 0, 0, 0, 3.35, 0, 0, 0, 0.12, 4.5, 4.7, 22.95)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WindowMullionHorizontal" type="MeshInstance3D" parent="BedroomDecor" unique_id=261873359]
+transform = Transform3D(6.8, 0, 0, 0, 0.12, 0, 0, 0, 0.12, 4.5, 4.7, 22.95)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="CurtainRod" type="MeshInstance3D" parent="BedroomDecor" unique_id=1977319736]
+transform = Transform3D(8.2, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 4.5, 6.7, 22.78)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitCylinder")
+
+[node name="CurtainLeft" type="MeshInstance3D" parent="BedroomDecor" unique_id=1804282578]
+transform = Transform3D(0.7, 0, 0, 0, 3.8, 0, 0, 0, 0.4, 0.55, 4.75, 22.78)
+material_override = SubResource("BedroomCurtainMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="CurtainRight" type="MeshInstance3D" parent="BedroomDecor" unique_id=348164613]
+transform = Transform3D(0.7, 0, 0, 0, 3.8, 0, 0, 0, 0.4, 8.45, 4.75, 22.78)
+material_override = SubResource("BedroomCurtainMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WallPosterFrame" type="MeshInstance3D" parent="BedroomDecor" unique_id=1395379437]
+transform = Transform3D(3.2, 0, 0, 0, 2.5, 0, 0, 0, 0.16, -6.5, 4.7, 23.1)
+material_override = SubResource("BedroomWoodMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="WallPoster" type="MeshInstance3D" parent="BedroomDecor" unique_id=1696984648]
+transform = Transform3D(2.9, 0, 0, 0, 2.2, 0, 0, 0, 0.04, -6.5, 4.7, 23)
+material_override = SubResource("BedroomPosterMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="PosterSun" type="MeshInstance3D" parent="BedroomDecor" unique_id=1256223453]
+transform = Transform3D(0.65, 0, 0, 0, 0.65, 0, 0, 0, 0.12, -6.5, 5.1, 22.96)
+material_override = SubResource("BedroomBookYellowMaterial")
+mesh = SubResource("BedroomUnitSphere")
+
+[node name="ToyChest" type="MeshInstance3D" parent="BedroomDecor" unique_id=1823391132]
+transform = Transform3D(2.5, 0, 0, 0, 1.25, 0, 0, 0, 1.7, -7.3, 2.45, 16.3)
+material_override = SubResource("BedroomFabricMaterial")
+mesh = SubResource("BedroomUnitBox")
+
+[node name="ToyChestLid" type="MeshInstance3D" parent="BedroomDecor" unique_id=66637701]
+transform = Transform3D(2.65, 0, 0, 0, 0.14, 0, 0, 0, 1.82, -7.3, 3.1, 16.3)
+material_override = SubResource("BedroomDeskMaterial")
+mesh = SubResource("BedroomUnitBox")
