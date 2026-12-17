@@ -1,5 +1,7 @@
 [gd_scene format=4 uid="uid://dw1hi2s13prsm"]
 
+[ext_resource type="PackedScene" uid="uid://3nuh3jyq6vs4" path="res://scenes/scene 3/type_racer.tscn" id="1_4axuc"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l00r7"]
 resource_name = "Material"
 cull_mode = 2
@@ -111,6 +113,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_ofu4i"]
+resource_local_to_scene = true
 resource_name = "computer_Cube_001"
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
@@ -172,3 +175,9 @@ mesh = SubResource("ArrayMesh_ofu4i")
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1741044024]
 transform = Transform3D(0.8747805, 0, 0, 0, 0, -0.6730844, 0, 0.06077901, 0, 0, 0.8390075, -0.8344457)
 shape = SubResource("ConcavePolygonShape3D_4axuc")
+
+[node name="GameViewport" type="SubViewport" parent="." unique_id=12471333]
+size = Vector2i(1280, 720)
+render_target_update_mode = 4
+
+[node name="TypeRacer" parent="GameViewport" unique_id=546602412 instance=ExtResource("1_4axuc")]
