@@ -14,18 +14,19 @@ background_mode = 2
 sky = SubResource("Sky_gjgbm")
 glow_enabled = true
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t8uag"]
-albedo_color = Color(0.16901115, 0.38973725, 1, 1)
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_65nxu"]
-material = SubResource("StandardMaterial3D_t8uag")
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_warnb"]
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7au28"]
 albedo_color = Color(0.41213226, 0.23917893, 0.13523608, 1)
 metallic = 0.71
 roughness = 0.18
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t8uag"]
+albedo_color = Color(0.47419828, 0.63896346, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_7au28"]
+material = SubResource("StandardMaterial3D_t8uag")
+height = 2.71875
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j666i"]
 
 [node name="Scene2" type="Node3D" unique_id=1136385969]
 
@@ -108,21 +109,6 @@ size = Vector3(1.817, 0.5, 46.668)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.252237, 1.9896512, 3.4452858)
 size = Vector3(0.32901382, 4.131606, 0.3102436)
 
-[node name="player" type="CharacterBody3D" parent="." unique_id=745042387]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6768303, 2.9422398, 9.101641)
-script = ExtResource("1_7au28")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="player" unique_id=1662553266]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03882122, 0.015160084, -0.07927132)
-mesh = SubResource("CapsuleMesh_65nxu")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1477626286]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005344391, 0.039791107, -0.085042)
-shape = SubResource("CapsuleShape3D_warnb")
-
-[node name="Camera3D" type="Camera3D" parent="player" unique_id=1996490668]
-transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 0, 3.1429539, 2.9773917)
-
 [node name="chaise" type="CSGBox3D" parent="." unique_id=1875532336]
 transform = Transform3D(-0.02815944, 0, -0.99960345, 0, 1, 0, 0.99960345, 0, -0.02815944, 14.345075, 1.2219579, 8.721073)
 use_collision = true
@@ -143,3 +129,17 @@ material = SubResource("StandardMaterial3D_7au28")
 transform = Transform3D(0.9999978, 0, 3.7252903e-08, 0, 1, 0, -3.7252903e-08, 0, 0.9999978, 2.3569784, -0.60822344, 0.17034626)
 size = Vector3(0.21264648, 0.89990234, 0.38378906)
 material = SubResource("StandardMaterial3D_7au28")
+
+[node name="player" type="CharacterBody3D" parent="." unique_id=676214026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9422398, 0)
+script = ExtResource("1_7au28")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="player" unique_id=577390058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09751749, 0)
+mesh = SubResource("CapsuleMesh_7au28")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=840174375]
+shape = SubResource("CapsuleShape3D_j666i")
+
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=1135272380]
+transform = Transform3D(1, 0, 0, 0, 0.7847697, 0.6197876, 0, -0.6197876, 0.7847697, 0, 5.659973, 2.9773917)

@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cv6o3rc2jvwsn" path="res://assets/models/Low-poly-tree/Tree_01.fbx" id="3_h66c0"]
 [ext_resource type="PackedScene" uid="uid://bnylr6pb5sm51" path="res://assets/models/Low-poly-tree/Tree_02.fbx" id="4_ueetv"]
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="6_h66c0"]
+[ext_resource type="PackedScene" uid="uid://cvpho84lx0pcc" path="res://assets/models/Car.glb" id="6_ueetv"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_kwm3p"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -17,8 +18,6 @@ sky_material = SubResource("ProceduralSkyMaterial_kwm3p")
 background_mode = 2
 sky = SubResource("Sky_gjgbm")
 glow_enabled = true
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_warnb"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uyx4d"]
 vertex_color_use_as_albedo = true
@@ -73,14 +72,23 @@ albedo_color = Color(0.14901961, 0.23137255, 0.33333334, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o72ex"]
 albedo_color = Color(0.27058825, 0.28627452, 0.3019608, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h66c0"]
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h66c0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t8uag"]
 albedo_color = Color(0.47419828, 0.63896346, 1, 1)
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_ueetv"]
-material = SubResource("StandardMaterial3D_h66c0")
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_56aps"]
+material = SubResource("StandardMaterial3D_t8uag")
 height = 2.71875
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lsdja"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ixwfk"]
+albedo_color = Color(0.47419828, 0.63896346, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_h66c0"]
+material = SubResource("StandardMaterial3D_ixwfk")
+height = 2.71875
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ueetv"]
 
 [node name="Scene1" type="Node3D" unique_id=1136385969]
 
@@ -90,13 +98,6 @@ environment = SubResource("Environment_l8wkv")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=728444701]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -13.585769, 99.08653, 5.8312244)
 shadow_enabled = true
-
-[node name="Sol" type="CSGBox3D" parent="." unique_id=51667421]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07643461, -0.31136703, -304.33505)
-size = Vector3(79.36084, 0.7799072, 672.8454)
-material = SubResource("StandardMaterial3D_warnb")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Sol" unique_id=251158414]
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1809101215]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.051111, -0.3724637, 8.6310215)
@@ -242,6 +243,10 @@ transform = Transform3D(0.9890032, 0.14789435, 0.0004070948, -0.14789167, 0.9889
 material_override = SubResource("StandardMaterial3D_q4ays")
 size = Vector3(6.7890406, 0.28259683, 12.182359)
 
+[node name="CSGBox3D8" type="CSGBox3D" parent="AbriBus" unique_id=1581633019]
+transform = Transform3D(0.989003, -0.14789158, 0.0009834182, 0.14789431, 0.9889589, -0.009328826, 0.00040709486, 0.009371708, 0.999956, 2.3058605, -2.1429248, -5.12055)
+size = Vector3(0.32901382, 4.131606, 0.3102436)
+
 [node name="CSGBox3D7" type="CSGBox3D" parent="AbriBus" unique_id=128005717]
 transform = Transform3D(0.989003, -0.14789158, 0.0009834182, 0.14789431, 0.9889589, -0.009328826, 0.00040709486, 0.009371708, 0.999956, 2.307642, -2.1817904, 4.668459)
 size = Vector3(0.32901382, 4.237685, 0.3102436)
@@ -288,10 +293,6 @@ size = Vector3(0.9211953, 0.5, 18.091232)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.656263, 0.24514437, -325.90558)
 material_override = SubResource("StandardMaterial3D_tg8ac")
 size = Vector3(1.817, 0.5, 652.0106)
-
-[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1581633019]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.480568, 1.9896512, 3.4452858)
-size = Vector3(0.32901382, 4.131606, 0.3102436)
 
 [node name="chaise" type="CSGBox3D" parent="." unique_id=2089279420]
 transform = Transform3D(-0.02815944, 0, -0.99960345, 0, 1, 0, 0.99960345, 0, -0.02815944, 18.573406, 1.2219579, 8.721073)
@@ -1279,10 +1280,14 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -31.222866, -3.3219872, -2
 [node name="Flowers_163" parent="Flowers_01" unique_id=1613551621 instance=ExtResource("2_56aps")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -31.222866, -3.3219872, -294.6202)
 
-[node name="CSGBox3D37" type="CSGBox3D" parent="Flowers_01" unique_id=1766072133]
+[node name="Sol" type="CSGBox3D" parent="Flowers_01" unique_id=1766072133]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.1070175, -3.6333542, -287)
 material_override = SubResource("StandardMaterial3D_o72ex")
+use_collision = true
 size = Vector3(79.36084, 0.7799072, 690.70056)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Flowers_01/Sol" unique_id=1910678281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 312.33545)
 
 [node name="Flowers_164" parent="Flowers_01" unique_id=1973168213 instance=ExtResource("1_megte")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -30.37172, -3.257698, -174.21922)
@@ -1350,16 +1355,29 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -31.222866, -3.3219872, -2
 [node name="Flowers_183" parent="Flowers_01" unique_id=1553950277 instance=ExtResource("2_56aps")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -31.222866, -3.3219872, -294.6202)
 
-[node name="player" type="CharacterBody3D" parent="." unique_id=721439986]
+[node name="player" type="CharacterBody3D" parent="." unique_id=121028196]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9422398, 0)
 script = ExtResource("6_h66c0")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="player" unique_id=606292012]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=9126889]
+shape = SubResource("CapsuleShape3D_h66c0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="player" unique_id=16601644]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09751749, 0)
-mesh = SubResource("CapsuleMesh_ueetv")
+mesh = SubResource("CapsuleMesh_56aps")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=103534709]
-shape = SubResource("CapsuleShape3D_lsdja")
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=647127675]
+transform = Transform3D(1, 0, 0, 0, 0.69926685, 0.71486074, 0, -0.71486074, 0.69926685, 0, 7.0938673, 4.457499)
 
-[node name="Camera3D" type="Camera3D" parent="player" unique_id=1628207135]
-transform = Transform3D(1, 0, 0, 0, 0.8197278, 0.5727534, 0, -0.5727534, 0.8197278, 0, 5.7905416, 3.49229)
+[node name="npc" type="CharacterBody3D" parent="." unique_id=115908497]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -27.095081, -8.867873, 11.919355)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="npc" unique_id=1500797385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2940898, 0)
+mesh = SubResource("CapsuleMesh_h66c0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="npc" unique_id=889719191]
+shape = SubResource("CapsuleShape3D_ueetv")
+
+[node name="Car" parent="." unique_id=1532241104 instance=ExtResource("6_ueetv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 5.619109, 1.422965, 10.232439)
