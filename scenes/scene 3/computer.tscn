@@ -1,5 +1,7 @@
 [gd_scene format=4 uid="uid://dw1hi2s13prsm"]
 
+[ext_resource type="PackedScene" uid="uid://3nuh3jyq6vs4" path="res://scenes/scene 3/type_racer.tscn" id="1_4axuc"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l00r7"]
 resource_name = "Material"
 cull_mode = 2
@@ -152,6 +154,13 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_soy3q")
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_bcgqn"]
+viewport_path = NodePath("GameViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mqxbi"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_bcgqn")
+
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4axuc"]
 data = PackedVector3Array(0.9335, 1, -0.85179996, -0.9335, -0.1109, -0.85179996, -0.9335, 1, -0.85179996, 0.9335, 1, -0.85179996, 0.9335, -0.1109, -0.85179996, -0.9335, -0.1109, -0.85179996, 1, -1, 1, -1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, -1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, -1, -1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1, 1, -1, 1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 0.9335, 1, 0.7621, 0.9335, -0.1109, -0.85179996, 0.9335, 1, -0.85179996, 0.9335, 1, 0.7621, 0.9335, -0.1109, 0.7621, 0.9335, -0.1109, -0.85179996, -0.9335, 1, -0.85179996, -0.9335, -0.1109, 0.7621, -0.9335, 1, 0.7621, -0.9335, 1, -0.85179996, -0.9335, -0.1109, -0.85179996, -0.9335, -0.1109, 0.7621, -0.9335, 1, 0.7621, 0.9335, -0.1109, 0.7621, 0.9335, 1, 0.7621, -0.9335, 1, 0.7621, -0.9335, -0.1109, 0.7621, 0.9335, -0.1109, 0.7621, 0.9335, 1, 0.7621, -1, 1, 1, -0.9335, 1, 0.7621, -0.9335, 1, 0.7621, -1, 1, 1, -1, 1, -1, 0.9335, 1, 0.7621, 1, 1, 1, -1, 1, 1, -0.9335, 1, 0.7621, -1, 1, -1, -0.9335, 1, -0.85179996, 0.9335, 1, -0.85179996, 1, 1, 1, 0.9335, 1, 0.7621, -0.9335, 1, -0.85179996, -1, 1, -1, 1, 1, -1, 0.9335, 1, -0.85179996, 1, 1, -1, 1, 1, 1, -0.9335, 1, -0.85179996, 1, 1, -1, 0.9335, 1, -0.85179996, 0.9335, -0.1109, -0.85179996, -0.9335, -0.1109, 0.7621, -0.9335, -0.1109, -0.85179996, 0.9335, -0.1109, -0.85179996, 0.9335, -0.1109, 0.7621, -0.9335, -0.1109, 0.7621)
 
@@ -168,7 +177,13 @@ shape = SubResource("ConcavePolygonShape3D_tlhvt")
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=766589751]
 transform = Transform3D(0.8747805, 0, 0, 0, 0, -0.6730844, 0, 0.06077901, 0, 0, 0.8390075, -0.8344457)
 mesh = SubResource("ArrayMesh_ofu4i")
+surface_material_override/2 = SubResource("StandardMaterial3D_mqxbi")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1741044024]
 transform = Transform3D(0.8747805, 0, 0, 0, 0, -0.6730844, 0, 0.06077901, 0, 0, 0.8390075, -0.8344457)
 shape = SubResource("ConcavePolygonShape3D_4axuc")
+
+[node name="GameViewport" type="SubViewport" parent="." unique_id=12471333]
+size = Vector2i(1280, 720)
+
+[node name="TypeRacer" parent="GameViewport" unique_id=546602412 instance=ExtResource("1_4axuc")]
