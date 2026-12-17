@@ -155,10 +155,11 @@ func _show_current_line() -> void:
 
 
 func _advance_dialogue() -> void:
-	if _dialogue_label.visible_characters < _dialogue_label.get_total_character_count():
+	var total_characters := _dialogue_label.get_total_character_count()
+	if _dialogue_label.visible_characters < total_characters:
 		if _typewriter_tween != null and _typewriter_tween.is_running():
 			_typewriter_tween.kill()
-		_dialogue_label.visible_characters = -1
+		_dialogue_label.visible_characters = total_characters
 		return
 
 	_current_line_index += 1

@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://b6v1viaswk4px"]
 
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_1resx"]
-[ext_resource type="Script" uid="uid://dloiplqmjpum6" path="res://scenes/scene 1/area_3d.gd" id="2_fidrb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5n27b"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -32,6 +31,17 @@ roughness = 0.54
 albedo_color = Color(0.972549, 0.7882353, 0.6039216, 1)
 metallic = 0.65
 roughness = 0.35
+
+[sub_resource type="GDScript" id="GDScript_1resx"]
+script/source = "extends Area3D
+
+func _ready():
+	body_entered.connect(_on_body_entered)
+
+func _on_body_entered(body):
+	if body is CharacterBody3D:
+		get_tree().change_scene_to_file(\"res://scenes/scene 1/scene2.tscn\")
+"
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_k87cs"]
 size = Vector3(3.7335205, 2.8121033, 0.9686966)
@@ -522,7 +532,7 @@ size = Vector3(4.7006836, 2.9816895, 6.8033447)
 
 [node name="Area3D" type="Area3D" parent="environnement/decort/Mure" unique_id=408194491]
 transform = Transform3D(1, 1.0482493e-08, -5.152642e-07, -1.0482514e-08, 1, -4.1176076e-08, 5.152642e-07, 4.1176083e-08, 1, 0.9384005, 1.345907, -0.1597302)
-script = ExtResource("2_fidrb")
+script = SubResource("GDScript_1resx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="environnement/decort/Mure/Area3D" unique_id=1079042390]
 transform = Transform3D(0.9999992, 4.9127266e-08, 3.9115548e-07, -1.792796e-08, 1.00018, -6.519258e-07, -3.091991e-07, -2.3376197e-06, 1.0001953, -0.42389917, 0.02740693, 0.5482904)

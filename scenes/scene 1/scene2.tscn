@@ -1,13 +1,9 @@
-<<<<<<< HEAD
-[gd_scene format=3 uid="uid://dkwtm4tcuu7yx"]
-=======
-[gd_scene format=3 uid="uid://bgwtwl1hy8ksf"]
->>>>>>> 2cf8b72740a6c6d6d4a759c3878e995608741bdf
+[gd_scene format=3 uid="uid://bc8qghrkhw0ca"]
 
-[ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_76mo5"]
-[ext_resource type="Script" uid="uid://gn0hkdx6qscu" path="res://scenes/scene 1/area_3d_2.gd" id="2_8qnfi"]
+[ext_resource type="Script" uid="uid://bag3vwbc463f" path="res://scripts/scene 1/player_cuisine.gd" id="1_76mo5"]
+[ext_resource type="Script" uid="uid://gn0hkdx6qscu" path="res://scripts/scene 1/area_3d_2.gd" id="2_8qnfi"]
 [ext_resource type="PackedScene" uid="uid://dv5dftrsr4tnq" path="res://scenes/scene 1/Idle.fbx" id="3_bebe"]
-[ext_resource type="Script" uid="uid://6mn7335c0bp7" path="res://scenes/scene 1/bebe.gd" id="4_bebe_script"]
+[ext_resource type="Script" uid="uid://6mn7335c0bp7" path="res://scripts/scene 1/bebe.gd" id="4_bebe_script"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2v6he"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -28,15 +24,6 @@ roughness = 0.54
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xy154"]
 albedo_color = Color(0.23753911, 0.23753914, 0.23753911, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k87cs"]
-albedo_color = Color(0.61960787, 0.44313726, 0.25882354, 1)
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_cmq7j"]
-material = SubResource("StandardMaterial3D_k87cs")
-top_radius = 1.1738281
-bottom_radius = 1.1738281
-height = 2.7737732
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5n27b"]
 albedo_color = Color(0.87791675, 0.87263596, 0.8366547, 0.94509804)
@@ -122,14 +109,6 @@ transform = Transform3D(1.2197994, 1.2805685e-09, 2.7846545e-07, -1.2805685e-08,
 operation = 2
 size = Vector3(4.7006836, 2.9816895, 6.8033447)
 
-[node name="anier2" type="MeshInstance3D" parent="environnement/decort" unique_id=1716932174]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.30925846, 2.9793396, -15.017162)
-mesh = SubResource("CylinderMesh_cmq7j")
-
-[node name="anier3" type="MeshInstance3D" parent="environnement/decort" unique_id=764167823]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8203225, 3.0828242, -14.413365)
-mesh = SubResource("CylinderMesh_cmq7j")
-
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=2074708197]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.357984, 5.77721, -2.314674)
 light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
@@ -151,7 +130,6 @@ mesh = SubResource("CapsuleMesh_8qnfi")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player2" unique_id=681633152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38365102, -2.1651883, 1.8375363)
-visible = false
 shape = SubResource("CapsuleShape3D_fcq8d")
 
 [node name="Camera3D" type="Camera3D" parent="player2" unique_id=1151389592]
