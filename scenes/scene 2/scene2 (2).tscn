@@ -6,17 +6,21 @@
 [ext_resource type="PackedScene" uid="uid://bnylr6pb5sm51" path="res://assets/models/Low-poly-tree/Tree_02.fbx" id="4_ueetv"]
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="6_h66c0"]
 [ext_resource type="PackedScene" uid="uid://cvpho84lx0pcc" path="res://assets/models/Car.glb" id="6_ueetv"]
+[ext_resource type="PackedScene" uid="uid://5sgjvi55w3xp" path="res://assets/models/voiture_bleue.glb" id="7_06we6"]
+[ext_resource type="PackedScene" uid="uid://d0nf1q7xv6qbu" path="res://assets/models/bus_jaune_blanc.glb" id="8_5jioa"]
+[ext_resource type="PackedScene" uid="uid://klqcgj2dm1ym" path="res://assets/models/voiture_verte.glb" id="9_mpvs0"]
+[ext_resource type="PackedScene" uid="uid://b15q1b464ww20" path="res://assets/models/bus_blanc_jaune.glb" id="10_fu0e2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_kwm3p"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_gjgbm"]
+[sub_resource type="Sky" id="Sky_027v6"]
 sky_material = SubResource("ProceduralSkyMaterial_kwm3p")
 
 [sub_resource type="Environment" id="Environment_l8wkv"]
 background_mode = 2
-sky = SubResource("Sky_gjgbm")
+sky = SubResource("Sky_027v6")
 glow_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uyx4d"]
@@ -74,18 +78,18 @@ albedo_color = Color(0.27058825, 0.28627452, 0.3019608, 1)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h66c0"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t8uag"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yv43k"]
 albedo_color = Color(0.47419828, 0.63896346, 1, 1)
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_56aps"]
-material = SubResource("StandardMaterial3D_t8uag")
+material = SubResource("StandardMaterial3D_yv43k")
 height = 2.71875
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ixwfk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tw1kw"]
 albedo_color = Color(0.47419828, 0.63896346, 1, 1)
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_h66c0"]
-material = SubResource("StandardMaterial3D_ixwfk")
+material = SubResource("StandardMaterial3D_tw1kw")
 height = 2.71875
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ueetv"]
@@ -96,7 +100,7 @@ height = 2.71875
 environment = SubResource("Environment_l8wkv")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=728444701]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -13.585769, 99.08653, 5.8312244)
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -13.585769, 31.65689, 5.8312244)
 shadow_enabled = true
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1809101215]
@@ -1377,4 +1381,16 @@ mesh = SubResource("CapsuleMesh_h66c0")
 shape = SubResource("CapsuleShape3D_ueetv")
 
 [node name="Car" parent="." unique_id=1532241104 instance=ExtResource("6_ueetv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 5.619109, 1.422965, 10.232439)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 5.619109, 1.422965, -36.750275)
+
+[node name="voiture_bleue" parent="." unique_id=2065856675 instance=ExtResource("7_06we6")]
+transform = Transform3D(-1.9999999, 0, -1.7484554e-07, 0, 2, 0, 1.7484554e-07, 0, -1.9999999, -5.2849708, 1.3819516, -9.303146)
+
+[node name="bus_jaune_blanc" parent="." unique_id=240382922 instance=ExtResource("8_5jioa")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, 4.9374576, 0.07858658, 13.383347)
+
+[node name="voiture_verte" parent="." unique_id=1792695778 instance=ExtResource("9_mpvs0")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, -6.0137463, 1.2879109, -66.294136)
+
+[node name="bus_blanc_jaune" parent="." unique_id=99556754 instance=ExtResource("10_fu0e2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -6.0615573, 0.07858467, -112.36617)
