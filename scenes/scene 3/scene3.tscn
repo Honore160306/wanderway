@@ -29,11 +29,6 @@ albedo_color = Color(0.972236, 0.788065, 0.60257185, 1)
 metallic = 0.65
 roughness = 0.35
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5e78o"]
-albedo_color = Color(0.972549, 0.7882353, 0.6039216, 1)
-metallic = 0.65
-roughness = 0.35
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j6f21"]
 albedo_color = Color(0.23753911, 0.23753914, 0.23753911, 1)
 
@@ -65,14 +60,14 @@ shape = SubResource("CapsuleShape3D_t8uag")
 [node name="Camera3D" type="Camera3D" parent="player" unique_id=1368626130]
 transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 0, 3.1429539, 2.9773917)
 
-[node name="player2" type="CharacterBody3D" parent="." unique_id=1970974253]
+[node name="npc" type="CharacterBody3D" parent="." unique_id=1970974253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.655343, 2.6606784, -19.445839)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="player2" unique_id=108614427]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="npc" unique_id=108614427]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2940898, 0)
 mesh = SubResource("CapsuleMesh_t8uag")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="player2" unique_id=1393145793]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="npc" unique_id=1393145793]
 shape = SubResource("CapsuleShape3D_t8uag")
 
 [node name="environnement" type="Node3D" parent="." unique_id=333627771]
@@ -89,12 +84,6 @@ material = SubResource("StandardMaterial3D_88hs2")
 transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, -0.087890625, 13.314789, -0.041280746)
 use_collision = true
 size = Vector3(34.11499, 0.2626953, 46.73877)
-
-[node name="CSGBox3D6" type="CSGBox3D" parent="environnement/CSG" unique_id=1032781035]
-transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, 10.373, 1.644, 26.869)
-use_collision = true
-size = Vector3(13.544617, 0.2626953, 8.27832)
-material = SubResource("StandardMaterial3D_5e78o")
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="environnement/CSG" unique_id=606587422]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -0.5354394, 0, 1, -2.3404798e-08, -0.049438477, 4.0001545, -23.235903)
@@ -165,7 +154,7 @@ material = SubResource("StandardMaterial3D_2xt27")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.4579315, 1.9306877, -16.841118)
 
 [node name="table" type="CSGBox3D" parent="environnement/decort/table_chaisee/table_chaise" unique_id=117444185]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5321269, 1.0505779, -0.46372795)
+transform = Transform3D(1.795618, 0, 0, 0, 1, 0, 0, 0, 1, 0.5321274, 1.0505779, -0.46372795)
 use_collision = true
 size = Vector3(2.1845703, 0.30371094, 2.032959)
 material = SubResource("StandardMaterial3D_2xt27")
@@ -464,16 +453,19 @@ material = SubResource("StandardMaterial3D_2xt27")
 [node name="computer" type="Node3D" parent="environnement/decort" unique_id=1651863960]
 
 [node name="computer" parent="environnement/decort/computer" unique_id=1917330033 instance=ExtResource("2_ixwfk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2036433, 3.1975503, 2.4285955)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.0622067, 3.1975503, 2.768134)
+
+[node name="computer4" parent="environnement/decort/computer" unique_id=1335917861 instance=ExtResource("2_ixwfk")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.009162, 3.1975503, -17.573696)
 
 [node name="computer3" parent="environnement/decort/computer" unique_id=308950051 instance=ExtResource("2_ixwfk")]
-transform = Transform3D(0.7899348, 0, 0.61319077, 0, 1, 0, -0.61319077, 0, 0.7899348, -4.569223, 3.1975503, -3.5326147)
+transform = Transform3D(0.7899348, 0, 0.61319077, 0, 1, 0, -0.61319077, 0, 0.7899348, -4.569223, 3.1975503, -3.3036916)
 
 [node name="computer2" parent="environnement/decort/computer" unique_id=1918995593 instance=ExtResource("2_ixwfk")]
-transform = Transform3D(0.7908157, 0, -0.6120543, 0, 1, 0, 0.6120543, 0, 0.7908157, 9.403574, 3.1975503, 2.4285955)
+transform = Transform3D(0.6259372, 0, -0.7798734, 0, 1, 0, 0.7798734, 0, 0.6259372, 8.697188, 3.1975503, 2.5927267)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=705379001]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.469511, 2.1941543)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.459652, 2.1941543)
 light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
 light_energy = 5.436
 light_indirect_energy = 2.109
