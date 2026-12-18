@@ -4,6 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://cqbbmgptldynl" path="res://assets/models/Low-poly-tree/Flowers_02.fbx" id="2_56aps"]
 [ext_resource type="PackedScene" uid="uid://cv6o3rc2jvwsn" path="res://assets/models/Low-poly-tree/Tree_01.fbx" id="3_h66c0"]
 [ext_resource type="PackedScene" uid="uid://bnylr6pb5sm51" path="res://assets/models/Low-poly-tree/Tree_02.fbx" id="4_ueetv"]
+[ext_resource type="PackedScene" uid="uid://loxrfqixt3mt" path="res://assets/models/buildings/01_immeuble_residentiel.glb" id="11_76exp"]
+[ext_resource type="PackedScene" uid="uid://bw7kqlceklvwa" path="res://assets/models/buildings/02_immeuble_moderne.glb" id="12_54t4i"]
+[ext_resource type="PackedScene" uid="uid://stiwhgwukvmu" path="res://assets/models/buildings/03_batiment_commercial.glb" id="13_yysm7"]
+[ext_resource type="PackedScene" uid="uid://30r3gfrbyeoi" path="res://assets/models/buildings/04_immeuble_urbain.glb" id="14_labem"]
+[ext_resource type="PackedScene" uid="uid://dragppmy5nvsl" path="res://assets/models/buildings/05_maison_urbaine.glb" id="15_lcspj"]
+[ext_resource type="PackedScene" uid="uid://bqbfquipymrlo" path="res://assets/models/buildings/06_immeuble_angle.glb" id="16_7n8ke"]
+[ext_resource type="PackedScene" uid="uid://hay1m1altjan" path="res://assets/models/buildings/08_tour_olive.glb" id="17_qc6h8"]
+[ext_resource type="PackedScene" uid="uid://b3yi0po7wyg6h" path="res://assets/models/buildings/11_parcelle_gazon_2x2.glb" id="18_0a3d5"]
 [ext_resource type="Script" uid="uid://dt4jycb3mybfg" path="res://scripts/Scene 2/poursuite_manager.gd" id="mgr"]
 [ext_resource type="PackedScene" path="res://scenes/scene 2/voiture_bleue.tscn" id="s_bleue"]
 [ext_resource type="PackedScene" path="res://scenes/scene 2/bus_jaune_blanc.tscn" id="s_bus1"]
@@ -26,8 +34,6 @@ glow_enabled = true
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uyx4d"]
 vertex_color_use_as_albedo = true
 albedo_color = Color(0.14901961, 0.23137255, 0.33333334, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ul0n"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4x3qk"]
 albedo_color = Color(0.72156864, 0.7137255, 0.6784314, 1)
@@ -116,127 +122,6 @@ radius = 0.8933791
 [node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1388267086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5997505, 1.6456716, 18.789402)
 size = Vector3(0.42578125, 3.1489868, 0.39013672)
-
-[node name="Batiment" type="CSGBox3D" parent="." unique_id=232603075]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.118166, 5.129957, 8.053768)
-material_override = SubResource("StandardMaterial3D_3ul0n")
-size = Vector3(6.288643, 17.330696, 15.479256)
-
-[node name="CSGBox3D16" type="CSGBox3D" parent="Batiment" unique_id=1116400044]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.061537, 1.074811, -70.41419)
-size = Vector3(5.94252, 19.480318, 9.136246)
-
-[node name="CSGBox3D21" type="CSGBox3D" parent="Batiment" unique_id=493906293]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.694035, 15.469343, -99.666916)
-size = Vector3(5.94252, 48.26938, 15.479744)
-
-[node name="CSGBox3D22" type="CSGBox3D" parent="Batiment" unique_id=1213368086]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.983055, 15.469343, -99.666916)
-size = Vector3(9.238316, 48.26938, 15.479744)
-
-[node name="CSGBox3D23" type="CSGBox3D" parent="Batiment" unique_id=1142461875]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.238213, 11.266684, -148.1813)
-size = Vector3(9.238316, 39.86406, 15.479744)
-
-[node name="CSGBox3D28" type="CSGBox3D" parent="Batiment" unique_id=1684872044]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9044495, 11.266684, -148.1813)
-size = Vector3(9.238316, 39.86406, 15.479744)
-
-[node name="CSGBox3D25" type="CSGBox3D" parent="Batiment" unique_id=583374838]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.238213, 25.5973, -233.7045)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D30" type="CSGBox3D" parent="Batiment" unique_id=23862266]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.517735, 25.5973, -281.97397)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D31" type="CSGBox3D" parent="Batiment" unique_id=1076022659]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.082645, 25.5973, -281.97397)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D20" type="CSGBox3D" parent="Batiment" unique_id=73691191]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.528046, 7.3814507, -38.510143)
-size = Vector3(5.94252, 32.093597, 9.136246)
-
-[node name="CSGBox3D17" type="CSGBox3D" parent="Batiment" unique_id=2115623374]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.89428, 1.4895449, -38.510143)
-size = Vector3(4.5569153, 16.00438, 9.136246)
-
-[node name="CSGBox3D26" type="CSGBox3D" parent="Batiment" unique_id=1882973066]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.115067, 1.4895449, -185.5683)
-size = Vector3(4.5569153, 20.309786, 9.136246)
-
-[node name="CSGBox3D27" type="CSGBox3D" parent="Batiment" unique_id=484449649]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.757305, 8.771046, -210.14276)
-size = Vector3(4.5569153, 34.872787, 9.136246)
-
-[node name="CSGBox3D29" type="CSGBox3D" parent="Batiment" unique_id=1724488710]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.815737, 8.771046, -189.552)
-size = Vector3(15.110977, 34.872787, 9.136246)
-
-[node name="CSGBox3D40" type="CSGBox3D" parent="Batiment" unique_id=2039953922]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.483845, 1.074811, -359.8385)
-size = Vector3(5.94252, 19.480318, 9.136246)
-
-[node name="CSGBox3D41" type="CSGBox3D" parent="Batiment" unique_id=1451038602]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.602722, 15.469343, -389.0912)
-size = Vector3(5.94252, 48.26938, 15.479744)
-
-[node name="CSGBox3D42" type="CSGBox3D" parent="Batiment" unique_id=1919800922]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.392307, 11.266684, -437.6056)
-size = Vector3(9.238316, 39.86406, 15.479744)
-
-[node name="CSGBox3D43" type="CSGBox3D" parent="Batiment" unique_id=1647006869]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.00371, 25.5973, -571.39825)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D44" type="CSGBox3D" parent="Batiment" unique_id=503728608]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.83971, 7.3814507, -327.93445)
-size = Vector3(5.94252, 32.093597, 9.136246)
-
-[node name="CSGBox3D45" type="CSGBox3D" parent="Batiment" unique_id=583796422]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.212376, 8.771046, -478.9763)
-size = Vector3(15.110977, 34.872787, 9.136246)
-
-[node name="CSGBox3D18" type="CSGBox3D" parent="Batiment" unique_id=1665868001]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.58091, 5.0775642, -67.997055)
-size = Vector3(4.5569153, 27.485825, 9.136246)
-
-[node name="CSGBox3D32" type="CSGBox3D" parent="Batiment" unique_id=685055887]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.690224, 15.469343, -392.09473)
-size = Vector3(9.238316, 48.26938, 15.479744)
-
-[node name="CSGBox3D33" type="CSGBox3D" parent="Batiment" unique_id=88113659]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.435066, 11.266684, -440.60913)
-size = Vector3(9.238316, 39.86406, 15.479744)
-
-[node name="CSGBox3D34" type="CSGBox3D" parent="Batiment" unique_id=618160263]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.435066, 25.5973, -526.1324)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D35" type="CSGBox3D" parent="Batiment" unique_id=418194571]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.435066, 25.5973, -574.4018)
-size = Vector3(9.238316, 68.52529, 15.479744)
-
-[node name="CSGBox3D36" type="CSGBox3D" parent="Batiment" unique_id=797750575]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.778999, 1.4895449, -330.93796)
-size = Vector3(4.5569153, 16.00438, 9.136246)
-
-[node name="CSGBox3D37" type="CSGBox3D" parent="Batiment" unique_id=2099926539]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.012016, 1.4895449, -469.12766)
-size = Vector3(4.5569153, 20.309786, 9.136246)
-
-[node name="CSGBox3D38" type="CSGBox3D" parent="Batiment" unique_id=1353873370]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.936621, 8.771046, -494.28903)
-size = Vector3(4.5569153, 34.872787, 9.136246)
-
-[node name="CSGBox3D39" type="CSGBox3D" parent="Batiment" unique_id=31774423]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.093475, 5.0775642, -360.42487)
-size = Vector3(4.5569153, 27.485825, 9.136246)
-
-[node name="CSGBox3D19" type="CSGBox3D" parent="Batiment" unique_id=1043397825]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.96206, 5.0775642, -67.997055)
-size = Vector3(4.5569153, 27.485825, 9.136246)
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=19491636]
 transform = Transform3D(1, 1.6438526e-07, -5.820766e-11, -3.5717312e-07, 1, 0, 2.066372e-09, -1.1175871e-08, 1, 11.946777, 0.16139889, 24.896069)
@@ -379,7 +264,7 @@ size = Vector3(0.21264648, 0.89990234, 0.38378906)
 material = SubResource("StandardMaterial3D_t2tsk")
 
 [node name="Ligne Route" type="CSGBox3D" parent="." unique_id=2074764955]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027593613, -0.050001383, 26.8976)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027593613, -0.050001383, 46.93107)
 size = Vector3(0.727417, 0.14404297, 4.703186)
 material = SubResource("StandardMaterial3D_jjaof")
 
@@ -1429,3 +1314,243 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.402279, 0.08, -361.81628)
 vitesse = 16.0
 direction = Vector3(0, 0, -1)
+
+[node name="Batiment" parent="." unique_id=526873324 instance=ExtResource("11_76exp")]
+transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, 28.362583, 0.07858372, -41.910957)
+
+[node name="02_immeuble_moderne" parent="Batiment" unique_id=2133747284 instance=ExtResource("12_54t4i")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -32.477142, 1.2721866e-06, 18.761442)
+
+[node name="03_batiment_commercial" parent="Batiment" unique_id=1200343529 instance=ExtResource("13_yysm7")]
+transform = Transform3D(-0.6666647, 0, 0.0016251602, 0, 0.6666667, 0, -0.0016251602, 0, -0.6666647, -10.247862, 9.536743e-07, 17.445602)
+
+[node name="03_batiment_commercial3" parent="Batiment" unique_id=1958115835 instance=ExtResource("13_yysm7")]
+transform = Transform3D(-0.6666647, 0, 0.0016251602, 0, 0.6666667, 0, -0.0016251602, 0, -0.6666647, -19.239466, 9.536743e-07, 17.445602)
+
+[node name="03_batiment_commercial2" parent="Batiment" unique_id=2118332413 instance=ExtResource("13_yysm7")]
+transform = Transform3D(-0.999997, 0, 0.00243774, 0, 1, 0, -0.00243774, 0, -0.999997, -90.79719, 9.536743e-07, 18.585487)
+
+[node name="04_immeuble_urbain" parent="Batiment" unique_id=811723976 instance=ExtResource("14_labem")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.617016, 3.1851232e-07, 15.707486)
+
+[node name="05_maison_urbaine" parent="Batiment" unique_id=749768371 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-0.6666667, 0, -5.828185e-08, 0, 0.6666667, 0, 5.828185e-08, 0, -0.6666667, 5.026884, 3.1851232e-07, 17.54324)
+
+[node name="05_maison_urbaine7" parent="Batiment" unique_id=1399676628 instance=ExtResource("15_lcspj")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, 9.064879, 3.1851232e-07, 1.3586512)
+
+[node name="05_maison_urbaine2" parent="Batiment" unique_id=89929520 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-0.6666667, 0, -5.828185e-08, 0, 0.6666667, 0, 5.828185e-08, 0, -0.6666667, 2.1338234, 3.1851232e-07, 17.54324)
+
+[node name="05_maison_urbaine3" parent="Batiment" unique_id=1714609746 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-0.6666667, 0, -5.828185e-08, 0, 0.6666667, 0, 5.828185e-08, 0, -0.6666667, -0.8066387, 3.1851232e-07, 17.54324)
+
+[node name="05_maison_urbaine4" parent="Batiment" unique_id=2018538198 instance=ExtResource("15_lcspj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.649277, 3.1851232e-07, -0.26775932)
+
+[node name="05_maison_urbaine5" parent="Batiment" unique_id=339401331 instance=ExtResource("15_lcspj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.542336, 3.1851232e-07, -0.26775932)
+
+[node name="05_maison_urbaine6" parent="Batiment" unique_id=1743545664 instance=ExtResource("15_lcspj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.482796, 3.1851232e-07, -0.26775932)
+
+[node name="06_immeuble_angle" parent="Batiment" unique_id=1635271143 instance=ExtResource("16_7n8ke")]
+transform = Transform3D(1.1666667, 0, 0, 0, 1.1666667, 0, 0, 0, 1.1666667, -12.486258, 9.536743e-07, -0.12546349)
+
+[node name="08_tour_olive" parent="Batiment" unique_id=814613041 instance=ExtResource("17_qc6h8")]
+transform = Transform3D(1.1666667, 0, 0, 0, 1.1666667, 0, 0, 0, 1.1666667, -31.268732, 9.536743e-07, 0.08390045)
+
+[node name="08_tour_olive2" parent="Batiment" unique_id=593865352 instance=ExtResource("17_qc6h8")]
+transform = Transform3D(1.1666667, 0, 0, 0, 1.1666667, 0, 0, 0, 1.1666667, -77.211716, 9.536743e-07, 0.08390236)
+
+[node name="11_parcelle_gazon_2x2" parent="Batiment" unique_id=921413130 instance=ExtResource("18_0a3d5")]
+transform = Transform3D(-1.4570462e-08, 0, 0.33333334, 0, 0.33333334, 0, -0.33333334, 0, -1.4570462e-08, -10.258207, 1.2721866e-06, 14.099928)
+
+[node name="11_parcelle_gazon_2x3" parent="Batiment" unique_id=1208959783 instance=ExtResource("18_0a3d5")]
+transform = Transform3D(-1.4570462e-08, 0, 0.33333334, 0, 0.33333334, 0, -0.33333334, 0, -1.4570462e-08, -10.258207, 1.2721866e-06, 15.499027)
+
+[node name="11_parcelle_gazon_2x4" parent="Batiment" unique_id=1110172166 instance=ExtResource("18_0a3d5")]
+transform = Transform3D(-1.4570462e-08, 0, 0.33333334, 0, 0.33333334, 0, -0.33333334, 0, -1.4570462e-08, -10.258207, 1.2721866e-06, 14.823995)
+
+[node name="01_immeuble_residentiel2" parent="Batiment" unique_id=1937694093 instance=ExtResource("11_76exp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.77292, 9.536743e-07, 0.09418678)
+
+[node name="01_immeuble_residentiel5" parent="Batiment" unique_id=1445381058 instance=ExtResource("11_76exp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -113.86603, 0, 19.335957)
+
+[node name="05_maison_urbaine8" parent="Batiment" unique_id=749107214 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-0.6666667, 0, -5.828185e-08, 0, 0.6666667, 0, 5.828185e-08, 0, -0.6666667, -104.80115, 3.1851232e-07, 18.300333)
+
+[node name="05_maison_urbaine9" parent="Batiment" unique_id=589918541 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -167.5153, 3.1851232e-07, 19.068197)
+
+[node name="05_maison_urbaine10" parent="Batiment" unique_id=1608361684 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -170.40837, 3.1851232e-07, 19.068197)
+
+[node name="05_maison_urbaine11" parent="Batiment" unique_id=1214502293 instance=ExtResource("15_lcspj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -173.3488, 3.1851232e-07, 19.0682)
+
+[node name="06_immeuble_angle2" parent="Batiment" unique_id=1088398657 instance=ExtResource("16_7n8ke")]
+transform = Transform3D(-1.1666667, 0, -1.0199324e-07, 0, 1.1666667, 0, 1.0199324e-07, 0, -1.1666667, -126.35228, 9.536743e-07, 19.210493)
+
+[node name="08_tour_olive3" parent="Batiment" unique_id=1271088773 instance=ExtResource("17_qc6h8")]
+transform = Transform3D(-1.1666667, 0, -1.0199324e-07, 0, 1.1666667, 0, 1.0199324e-07, 0, -1.1666667, -140.90422, 9.536743e-07, 19.419857)
+
+[node name="08_tour_olive4" parent="Batiment" unique_id=617502236 instance=ExtResource("17_qc6h8")]
+transform = Transform3D(-1.1666667, 0, -1.0199324e-07, 0, 1.1666667, 0, 1.0199324e-07, 0, -1.1666667, -191.07771, 9.536743e-07, 19.419859)
+
+[node name="01_immeuble_residentiel6" parent="Batiment" unique_id=1188721695 instance=ExtResource("11_76exp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -155.17671, 9.536743e-07, 19.430145)
+
+[node name="01_immeuble_residentiel3" parent="Batiment" unique_id=467273076 instance=ExtResource("11_76exp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -45.097466, 9.536743e-07, 18.596428)
+
+[node name="01_immeuble_residentiel4" parent="Batiment" unique_id=743885872 instance=ExtResource("11_76exp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -73.60036, 9.536743e-07, 18.596428)
+
+[node name="02_immeuble_moderne2" parent="Batiment" unique_id=1331253486 instance=ExtResource("12_54t4i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -144.54149, 1.2721866e-06, 0.39517212)
+
+[node name="03_batiment_commercial4" parent="Batiment" unique_id=1727364419 instance=ExtResource("13_yysm7")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, -126.59828, 9.536743e-07, 0.27508163)
+
+[node name="03_batiment_commercial5" parent="Batiment" unique_id=856998315 instance=ExtResource("13_yysm7")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, -134.45032, 9.536743e-07, 0.23592949)
+
+[node name="04_immeuble_urbain2" parent="Batiment" unique_id=1262961900 instance=ExtResource("14_labem")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -95.447334, 3.1851232e-07, -0.12231827)
+
+[node name="05_maison_urbaine12" parent="Batiment" unique_id=1642091343 instance=ExtResource("15_lcspj")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, -107.03746, 3.1851232e-07, 0.40017605)
+
+[node name="05_maison_urbaine13" parent="Batiment" unique_id=552550719 instance=ExtResource("15_lcspj")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, -109.93052, 3.1851232e-07, 0.40017605)
+
+[node name="05_maison_urbaine14" parent="Batiment" unique_id=1617856093 instance=ExtResource("15_lcspj")]
+transform = Transform3D(0.6666667, 0, -1.7763568e-15, 0, 0.6666667, 0, 1.7763568e-15, 0, 0.6666667, -112.87098, 3.1851232e-07, 0.40017605)
+
+[node name="01_immeuble_residentiel7" parent="Batiment" unique_id=385745846 instance=ExtResource("11_76exp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -157.1618, 9.536743e-07, 0.2301569)
+
+[node name="01_immeuble_residentiel8" parent="Batiment" unique_id=30010178 instance=ExtResource("11_76exp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -185.66473, 9.536743e-07, 0.23015785)
+
+[node name="Lumiere" type="OmniLight3D" parent="." unique_id=358707283]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 38.396404, 9.417538)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Lumiere" unique_id=1794621443]
+transform = Transform3D(1, 0, -3.5527137e-15, 0, 1, 0, 3.5527137e-15, 0, 1, -59.80871, 0, 4.5225024e-06)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Lumiere" unique_id=1615090833]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -128.16034, 0, 7.5101852e-06)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="Lumiere" unique_id=1733214912]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -190.41968, 0, 1.5951693e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="Lumiere" unique_id=103620974]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -250.36926, 5.2803154, 1.8574297e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="Lumiere" unique_id=532547585]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -318.1933, 0, 2.3446977e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="Lumiere" unique_id=1152067084]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -386.55554, 0, 2.8342009e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D8" type="OmniLight3D" parent="Lumiere" unique_id=559990975]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -450.0552, 0, 3.1113625e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D9" type="OmniLight3D" parent="Lumiere" unique_id=1973191282]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -504.57037, 0, 3.349781e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001
+
+[node name="OmniLight3D10" type="OmniLight3D" parent="Lumiere" unique_id=1007279463]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -566.75055, 0, 4.003197e-05)
+light_color = Color(0.9704087, 0.46845925, 0.17184411, 1)
+light_energy = 14.0
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 10.0
+shadow_enabled = true
+omni_range = 101.77
+omni_attenuation = 1.001

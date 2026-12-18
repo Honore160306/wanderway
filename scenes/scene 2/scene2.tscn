@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://cv6o3rc2jvwsn" path="res://assets/models/Low-poly-tree/Tree_01.fbx" id="2_o72ex"]
 [ext_resource type="PackedScene" uid="uid://cqbbmgptldynl" path="res://assets/models/Low-poly-tree/Flowers_02.fbx" id="4_nx5uf"]
 [ext_resource type="PackedScene" uid="uid://bnylr6pb5sm51" path="res://assets/models/Low-poly-tree/Tree_02.fbx" id="5_tg8ac"]
+[ext_resource type="PackedScene" uid="uid://loxrfqixt3mt" path="res://assets/models/buildings/01_immeuble_residentiel.glb" id="6_o72ex"]
+[ext_resource type="PackedScene" uid="uid://bw7kqlceklvwa" path="res://assets/models/buildings/02_immeuble_moderne.glb" id="7_nx5uf"]
 [ext_resource type="Script" uid="uid://bjgfutrke5acv" path="res://scripts/Scene 2/arret_bus_controller.gd" id="ctrl_arret"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_yaj6v"]
@@ -17,8 +19,6 @@ sky_material = SubResource("ProceduralSkyMaterial_yaj6v")
 background_mode = 2
 sky = SubResource("Sky_gjgbm")
 glow_enabled = true
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qwm4j"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ttsos"]
 albedo_color = Color(0.72156864, 0.7137255, 0.6784314, 1)
@@ -72,19 +72,6 @@ shadow_enabled = true
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=176227950]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.051111, -0.3724637, 8.6310215)
 size = Vector3(9.355175, 0.7799072, 17.105104)
-
-[node name="Batiment" type="CSGBox3D" parent="." unique_id=984648962]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.118166, 5.129957, 8.053768)
-material_override = SubResource("StandardMaterial3D_qwm4j")
-size = Vector3(6.288643, 17.330696, 15.479256)
-
-[node name="CSGBox3D20" type="CSGBox3D" parent="Batiment" unique_id=1838160520]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.336546, 10.622364, -26.25406)
-size = Vector3(5.94252, 32.093597, 9.136246)
-
-[node name="CSGBox3D17" type="CSGBox3D" parent="Batiment" unique_id=80037097]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.084114, 7.075425, -21.654156)
-size = Vector3(6.544571, 27.17614, 13.767342)
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=537261876]
 transform = Transform3D(1, 1.6438526e-07, -5.820766e-11, -3.5717312e-07, 1, 0, 2.066372e-09, -1.1175871e-08, 1, 11.946777, 0.16139889, 24.896069)
@@ -227,3 +214,9 @@ mesh = SubResource("CapsuleMesh_perso")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="npc" unique_id=848181487]
 shape = SubResource("CapsuleShape3D_onjhu")
+
+[node name="01_immeuble_residentiel" parent="." unique_id=526873324 instance=ExtResource("6_o72ex")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -19.159796, 0.12508392, 7.9231215)
+
+[node name="02_immeuble_moderne" parent="." unique_id=2133747284 instance=ExtResource("7_nx5uf")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 24.142303, 0.12508011, -13.325851)
