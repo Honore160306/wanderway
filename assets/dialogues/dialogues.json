@@ -1,0 +1,22 @@
+{
+  "rue_receveur_monologue": {
+	"nom": "Lucas",
+	"lignes": [
+	  "Le bus est déjà passé ?",
+      "Je vais demander au receveur."
+	]
+  },
+  "rue_receveur_intro": {
+	"nom": "Receveur",
+	"lignes": [
+	  "Il vient de partir, mon garçon !",
+      "Cours vite, tu peux encore le rattraper !"
+	]
+  },
+  "rue_receveur_fin": {
+	"nom": "Receveur",
+	"lignes": [
+      "Monte vite, on allait partir sans toi !"
+	]
+  }
+}
