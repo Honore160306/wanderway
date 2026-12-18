@@ -539,11 +539,6 @@ transform = Transform3D(0.94803786, 0, 0, 0, 1.039704, 0, 0, 0, 0.7772843, 3.509
 size = Vector3(0.31585985, 9.342285, 3.9439697)
 material = SubResource("BedroomAccentMaterial")
 
-[node name="CSGBox3D7" type="CSGBox3D" parent="environnement/CSG" unique_id=1115596393]
-transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, -0.087890625, 6.962152, -0.041280746)
-use_collision = true
-size = Vector3(34.11499, 0.2626953, 46.73877)
-
 [node name="CSGBox3D6" type="CSGBox3D" parent="environnement/CSG" unique_id=368180559]
 transform = Transform3D(1, 0, 0, 0, 0.5354394, 0, 0, 0, 1, 10.373, 1.644, 26.869)
 use_collision = true
@@ -567,15 +562,10 @@ use_collision = true
 size = Vector3(23.168243, 0.2626953, 11.209595)
 material = SubResource("BedroomWallMaterial")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="environnement/CSG/CSGBox3D3" unique_id=1623324217]
-transform = Transform3D(-4.371139e-08, 0, -1, 1, -2.7712554e-08, -4.371139e-08, -4.371139e-08, -0.63398933, 1.9106859e-15, 12.04664, -0.43710327, -0.86894083)
-operation = 2
-size = Vector3(2.8085938, 6.160034, 18.631828)
-
 [node name="CSGBox3D5" type="CSGBox3D" parent="environnement/CSG/CSGBox3D3" unique_id=878022202]
-transform = Transform3D(-4.371139e-08, 0, -1, 1, -2.7712554e-08, -4.371139e-08, -4.371139e-08, -0.63398933, 1.9106859e-15, -12.43611, -0.43710327, -0.86894083)
+transform = Transform3D(-4.371139e-08, 0, -1, 1, -2.7712554e-08, -4.371139e-08, -4.371139e-08, -0.63398933, 1.910687e-15, 5.6438503, -0.56085587, -0.72137976)
 operation = 2
-size = Vector3(2.8085938, 6.160034, 18.631828)
+size = Vector3(2.8085938, 6.160034, 5.3422813)
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="environnement/CSG" unique_id=1011440829]
 transform = Transform3D(-4.371139e-08, 1, -2.3404798e-08, 0, -4.371139e-08, -0.5354394, -1, -4.371139e-08, 1.0230562e-15, -17.127155, 4.0227203, 11.339836)
