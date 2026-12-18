@@ -4,12 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://cqbbmgptldynl" path="res://assets/models/Low-poly-tree/Flowers_02.fbx" id="2_56aps"]
 [ext_resource type="PackedScene" uid="uid://cv6o3rc2jvwsn" path="res://assets/models/Low-poly-tree/Tree_01.fbx" id="3_h66c0"]
 [ext_resource type="PackedScene" uid="uid://bnylr6pb5sm51" path="res://assets/models/Low-poly-tree/Tree_02.fbx" id="4_ueetv"]
-[ext_resource type="Script" uid="uid://dt4jycb3mybfg" path="res://scripts/Scene 2/poursuite_manager.gd" id="mgr"]
-[ext_resource type="PackedScene" path="res://scenes/scene 2/voiture_bleue.tscn" id="s_bleue"]
-[ext_resource type="PackedScene" path="res://scenes/scene 2/bus_jaune_blanc.tscn" id="s_bus1"]
-[ext_resource type="PackedScene" path="res://scenes/scene 2/bus_blanc_jaune.tscn" id="s_bus2"]
-[ext_resource type="PackedScene" path="res://scenes/scene 2/Car.tscn" id="s_car"]
-[ext_resource type="PackedScene" path="res://scenes/scene 2/voiture_verte.tscn" id="s_verte"]
+[ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="6_h66c0"]
+[ext_resource type="PackedScene" uid="uid://cvpho84lx0pcc" path="res://assets/models/Car.glb" id="6_ueetv"]
+[ext_resource type="PackedScene" uid="uid://5sgjvi55w3xp" path="res://assets/models/voiture_bleue.glb" id="7_06we6"]
+[ext_resource type="PackedScene" uid="uid://d0nf1q7xv6qbu" path="res://assets/models/bus_jaune_blanc.glb" id="8_5jioa"]
+[ext_resource type="PackedScene" uid="uid://klqcgj2dm1ym" path="res://assets/models/voiture_verte.glb" id="9_mpvs0"]
+[ext_resource type="PackedScene" uid="uid://b15q1b464ww20" path="res://assets/models/bus_blanc_jaune.glb" id="10_fu0e2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_kwm3p"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -94,8 +94,7 @@ height = 2.71875
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ueetv"]
 
-[node name="Scene3" type="Node3D" unique_id=1136385969]
-script = ExtResource("mgr")
+[node name="Scene1" type="Node3D" unique_id=1136385969]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1304088623]
 environment = SubResource("Environment_l8wkv")
@@ -1359,6 +1358,7 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -31.222866, -3.3219872, -2
 
 [node name="player" type="CharacterBody3D" parent="." unique_id=121028196]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9422398, 0)
+script = ExtResource("6_h66c0")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=9126889]
 shape = SubResource("CapsuleShape3D_h66c0")
@@ -1380,41 +1380,17 @@ mesh = SubResource("CapsuleMesh_h66c0")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="npc" unique_id=889719191]
 shape = SubResource("CapsuleShape3D_ueetv")
 
-[node name="BusJauneBlanc" parent="." unique_id=1055755624 instance=ExtResource("s_bus1")]
-transform = Transform3D(-0.99999994, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.99999994, 6.0298624, 0.08, -45.15623)
+[node name="Car" parent="." unique_id=1532241104 instance=ExtResource("6_ueetv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 5.619109, 1.422965, -36.750275)
 
-[node name="Voiture1" parent="." unique_id=58455245 instance=ExtResource("s_car")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4637394, 0.08, -6.120678)
+[node name="voiture_bleue" parent="." unique_id=2065856675 instance=ExtResource("7_06we6")]
+transform = Transform3D(-1.9999999, 0, -1.7484554e-07, 0, 2, 0, 1.7484554e-07, 0, -1.9999999, -5.2849708, 1.3819516, -9.303146)
 
-[node name="Voiture2" parent="." unique_id=1622740006 instance=ExtResource("s_bleue")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.168068, 0.08, -45)
+[node name="bus_jaune_blanc" parent="." unique_id=240382922 instance=ExtResource("8_5jioa")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, 4.9374576, 0.07858658, 13.383347)
 
-[node name="Voiture3" parent="." unique_id=450180551 instance=ExtResource("s_verte")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.255682, 0.08, -89.85162)
+[node name="voiture_verte" parent="." unique_id=1792695778 instance=ExtResource("9_mpvs0")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, -6.0137463, 1.2879109, -66.294136)
 
-[node name="Voiture4" parent="." unique_id=1768690916 instance=ExtResource("s_bus2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.905451, 0.08, -88.307755)
-
-[node name="Voiture5" parent="." unique_id=734884112 instance=ExtResource("s_car")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -120)
-
-[node name="Voiture6" parent="." unique_id=872961654 instance=ExtResource("s_bleue")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6894464, 0.08, -150)
-
-[node name="Voiture7" parent="." unique_id=1131886179 instance=ExtResource("s_verte")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.9979377, 0.08, -180)
-
-[node name="Voiture8" parent="." unique_id=539286763 instance=ExtResource("s_car")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.08, -210)
-
-[node name="Voiture9" parent="." unique_id=1579660352 instance=ExtResource("s_bleue")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2184277, 0.08, -295.81082)
-
-[node name="Voiture10" parent="." unique_id=1873332821 instance=ExtResource("s_verte")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -270)
-
-[node name="Voiture11" parent="." unique_id=1192372627 instance=ExtResource("s_car")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.092005, 0.08, -300)
-
-[node name="Voiture12" parent="." unique_id=954108488 instance=ExtResource("s_bleue")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.402279, 0.08, -361.81628)
+[node name="bus_blanc_jaune" parent="." unique_id=99556754 instance=ExtResource("10_fu0e2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -6.0615573, 0.07858467, -112.36617)

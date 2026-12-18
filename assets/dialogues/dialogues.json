@@ -67,8 +67,36 @@
 			"Monte vite, on allait partir sans toi !"
 		]
 	},
+	"cuisine-bebe": {
+		"nom": "Bébé",
+		"lignes": [
+			"Goo goo...",
+			"Le bébé sourit quand Lucas s'approche.",
+			"Il semble vouloir jouer."
+		]
+	},
+	"typerace-debut": {
+		"nom": "Prof",
+		"lignes": [
+			"Avance ici pour commencer ton examen.",
+			"Appuie sur E pour lui parler."
+		]
+	},
+	"typerace-prof": {
+		"nom": "Prof",
+		"lignes": [
+			"Bonjour, tu vas commencer ton examen pour tester\nta rapidité en typing."
+		]
+	},
+	"typerace-jeu-debut": {
+		"nom": "Prof",
+		"lignes": [
+			"Le timer commence quand tu fais le typing.",
+			"Tape le plus rapide possible."
+		]
+	},
 	"typerace-fin": {
-		"nom": "Narrateur",
+		"nom": "Prof",
 		"lignes": [
 			"Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
 			"Tu as développé ta vitesse et ta précision de frappe.",

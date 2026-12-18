@@ -25,6 +25,7 @@ var jeu_termine = false
 
 
 func _ready() -> void:
+	Dialogue.jouer("typerace-jeu-debut")
 	choisir_phrase()
 
 	input_text.text = ""
@@ -37,6 +38,9 @@ func _process(delta: float) -> void:
 	if jeu_commence and not jeu_termine:
 		temps_ecoule = Time.get_ticks_msec() / 1000.0 - temps_debut
 		timer_label.text = "Temps : %.2f s" % temps_ecoule
+	if jeu_termine:
+		Dialogue.jouer("typerace-fin")
+		get_tree().change_scene_to_file("res://scenes/scene 3/fin.tscn")
 
 
 func choisir_phrase() -> void:
