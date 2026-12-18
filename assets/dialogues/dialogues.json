@@ -69,18 +69,43 @@
 			"Cours vite, tu peux encore le rattraper !"
 		]
 	},
-	"typerace-fin": {
-		"nom": "Narrateur",
-		"lignes": [
-			"Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
-			"Tu as développé ta vitesse et ta précision de frappe.",
-			"Merci pour ta participation !"
-		]
-	},
 	"rue_receveur_fin": {
 		"nom": "Receveur",
 		"lignes": [
 			"Monte vite, on allait partir sans toi !"
+		]
+	},
+	
+	"typerace-debut": {
+		"nom": "Prof",
+		"lignes": [
+			"Avance ici pour commencer ton examen.",
+			"Appuye sur E pour la parler."
+		]
+	},
+	
+	"typerace-prof": {
+		"nom": "Prof",
+		"lignes": [
+			"Bonjour tu vas commencer ton examen pour tester
+			ta rapidité en typing."
+		]
+	},
+	
+	"typerace-jeu-debut": {
+		"nom": "Prof",
+		"lignes": [
+			"Le timer commence quand tu fais le typing.",
+			"Tape le plus rapide possible."
+		]
+	},
+	
+	"typerace-fin": {
+		"nom": "Prof",
+		"lignes": [
+			"Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
+			"Tu as développé ta vitesse et ta précision de frappe.",
+			"Merci pour ta participation !"
 		]
 	}
 }

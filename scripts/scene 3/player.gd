@@ -16,6 +16,7 @@ var playback
 func _ready():
 	animation_tree.active = true
 	playback = animation_tree.get("parameters/playback")
+	Dialogue.jouer("typerace-debut")
 
 func _physics_process(delta: float) -> void:
 
@@ -53,6 +54,7 @@ func _physics_process(delta: float) -> void:
 	# Interaction avec le NPC
 	if Input.is_action_just_pressed("action") and ray_cast_3d.is_colliding():
 		if ray_cast_3d.get_collider() == npc:
+			Dialogue.jouer("typerace-prof")
 			get_tree().change_scene_to_file("res://scenes/scene 3/scene3 (2).tscn")
 
 	move_and_slide()
