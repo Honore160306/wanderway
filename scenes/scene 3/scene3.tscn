@@ -2271,7 +2271,31 @@ transform = Transform3D(0.7899348, 0, 0.61319077, 0, 1, 0, -0.61319077, 0, 0.789
 transform = Transform3D(0.6259372, 0, -0.7798734, 0, 1, 0, 0.7798734, 0, 0.6259372, 8.697188, 3.1975503, 2.5927267)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="environnement" unique_id=705379001]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.684019, 2.1941543)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.684019, 3.0421977)
+light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
+light_energy = 5.975
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 3.492
+shadow_enabled = true
+omni_range = 39.076
+omni_attenuation = 1.001
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="environnement" unique_id=273873360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.684019, 19.850733)
+light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
+light_energy = 5.975
+light_indirect_energy = 2.648
+light_volumetric_fog_energy = 2.447
+light_size = 0.21
+light_specular = 3.492
+shadow_enabled = true
+omni_range = 39.076
+omni_attenuation = 1.001
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="environnement" unique_id=644933025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55812836, 12.612898, -20.006708)
 light_color = Color(0.57682735, 0.305489, 0.17250255, 1)
 light_energy = 5.975
 light_indirect_energy = 2.648

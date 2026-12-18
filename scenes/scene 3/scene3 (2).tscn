@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://3nuh3jyq6vs4" path="res://scenes/scene 3/type_racer.tscn" id="1_moqg3"]
 [ext_resource type="PackedScene" uid="uid://dw1hi2s13prsm" path="res://scenes/scene 3/computer.tscn" id="1_mqxbi"]
+[ext_resource type="AudioStream" uid="uid://8aa2tvlmv0pp" path="res://assets/music/typescript.mp3" id="2_music"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_moqg3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -16,6 +17,10 @@ sky = SubResource("Sky_w05fx")
 glow_enabled = true
 
 [node name="scene3 (2)" type="Node3D" unique_id=1136385969]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1459798640]
+stream = ExtResource("2_music")
+autoplay = true
 
 [node name="TypeRacer" parent="." unique_id=546602412 instance=ExtResource("1_moqg3")]
 

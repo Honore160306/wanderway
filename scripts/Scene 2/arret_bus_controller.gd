@@ -17,4 +17,5 @@ func _ready() -> void:
 	await marche.finished
 	await Dialogue.jouer("arret-bus-lucas")
 	GameState.minijeu_en_cours = "esquive"
+	GameState.tentatives_esquive = 3
 	Transition.aller_vers(scene_poursuite)
