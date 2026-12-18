@@ -8,4 +8,5 @@ func _ready() -> void:
 
 
 func _replay() -> void:
-	get_tree().change_scene_to_file("res://scenes/scene 3/scene3 (2).tscn")
+	GameState.reinitialiser()
+	get_tree().change_scene_to_file("res://scenes/scene 1/scene1.tscn")

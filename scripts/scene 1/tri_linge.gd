@@ -2,9 +2,14 @@ extends Node3D
 
 const PLAYER_PATH: NodePath = ^"../player2"
 const TRIAGE_MUSIC: AudioStream = preload("res://assets/music/triage_scene1.mp3")
+const SORT_SOUND: AudioStream = preload("res://assets/music/Bonus ling.mp3")
 const SCORE_CORRECT := 10
 const PENALTY_WRONG := 5
+const CHALLENGE_TIME_LIMIT := 60.0
 const FINISH_DIALOGUE_ID := "cuisine-grandmere-fin"
+const BABY_DIALOGUE_ID := "cuisine-bebe"
+const NEXT_SCENE := "res://scenes/scene 2/scene2.tscn"
+const TIMEOUT_SCENE := "res://scenes/scene 2/scene2_2.tscn"
 const BASKET_PATHS := {
 	"blanc": ^"../environnement/decort/Pannier1",
 	"bleu": ^"../environnement/decort/Pannier2",
@@ -30,13 +35,15 @@ var _music_player: AudioStreamPlayer
 var held_item: Area3D
 var score := 0
 var remaining_clothes := 0
+var _time_remaining := CHALLENGE_TIME_LIMIT
 var challenge_completed := false
 var _nearby_clothes: Array[Area3D] = []
 var _nearby_baskets: Array[Area3D] = []
 var _feedback_time := 0.0
-var _resume_after_dialogue := false
 var _score_label: Label
 var _remaining_label: Label
+var _timer_label: Label
+var _displayed_time_seconds := -1
 var _prompt_label: Label
 var _feedback_label: Label
 var _finish_panel: PanelContainer
@@ -68,12 +75,14 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	if _resume_after_dialogue and (
-		dialogue_manager == null or not dialogue_manager.is_dialogue_active
-	):
-		_resume_after_dialogue = false
-		player.set_physics_process(true)
-
+	if player == null:
+		return
+	if not challenge_completed:
+		_time_remaining = maxf(_time_remaining - delta, 0.0)
+		_update_timer()
+		if _time_remaining <= 0.0:
+			_expire_challenge()
+			return
 	if _feedback_time > 0.0:
 		_feedback_time = maxf(_feedback_time - delta, 0.0)
 		if _feedback_time == 0.0 and not challenge_completed:
@@ -106,7 +115,7 @@ func _refresh_proximity() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if challenge_completed or _resume_after_dialogue:
+	if challenge_completed:
 		return
 	if dialogue_manager != null and dialogue_manager.is_dialogue_active:
 		return
@@ -238,6 +247,7 @@ func _sort_item(basket: Area3D) -> void:
 
 	var sorted_item := held_item
 	held_item = null
+	_play_sort_sound()
 	score += SCORE_CORRECT
 	remaining_clothes = maxi(remaining_clothes - 1, 0)
 	sorted_item.set_meta("sorted", true)
@@ -248,6 +258,14 @@ func _sort_item(basket: Area3D) -> void:
 	_update_hud()
 	if remaining_clothes == 0:
 		_finish_challenge()
+
+
+func _play_sort_sound() -> void:
+	var sound_player := AudioStreamPlayer.new()
+	sound_player.stream = SORT_SOUND
+	sound_player.finished.connect(sound_player.queue_free)
+	add_child(sound_player)
+	sound_player.play()
 
 
 func _drop_item_for_retry(item: Area3D) -> void:
@@ -271,20 +289,49 @@ func _finish_challenge() -> void:
 	_prompt_label.text = "Défi terminé"
 	_feedback_label.text = "Mamie te remercie pour ton aide."
 	_feedback_time = 0.0
-	_resume_after_dialogue = true
-	get_tree().create_timer(1.2).timeout.connect(_continue_with_grandmother_dialogue)
+	get_tree().create_timer(1.2).timeout.connect(_play_completion_dialogues)
 
 
-func _continue_with_grandmother_dialogue() -> void:
-	if (
-		dialogue_manager != null
-		and dialogue_manager.dialogue_data.has(FINISH_DIALOGUE_ID)
-		and dialogue_manager.start_dialogue(FINISH_DIALOGUE_ID)
-	):
+func _expire_challenge() -> void:
+	challenge_completed = true
+	player.set_physics_process(false)
+	if _music_player != null:
+		_music_player.stop()
+	GameState.minijeu_en_cours = "esquive"
+	GameState.tentatives_esquive = 3
+	Transition.aller_vers(TIMEOUT_SCENE)
+
+
+func _play_completion_dialogues() -> void:
+	var grandmother_finished: bool = await _play_dialogue_and_wait(FINISH_DIALOGUE_ID)
+	if not grandmother_finished:
+		player.set_physics_process(true)
 		return
-	_feedback_label.text = "Mamie : Merci Lucas, tu es un bon garçon !"
-	_resume_after_dialogue = false
-	player.set_physics_process(true)
+
+	var baby_finished: bool = await _play_dialogue_and_wait(BABY_DIALOGUE_ID)
+	if not baby_finished:
+		player.set_physics_process(true)
+		return
+
+	Transition.aller_vers(NEXT_SCENE)
+
+
+func _play_dialogue_and_wait(dialogue_id: String) -> bool:
+	if dialogue_manager == null:
+		push_error("Dialogue indisponible pour la fin du tri : DialogueManager introuvable.")
+		return false
+
+	while dialogue_manager.is_dialogue_active:
+		await get_tree().process_frame
+
+	if not dialogue_manager.start_dialogue(dialogue_id):
+		push_error("Impossible de lancer le dialogue de fin : %s." % dialogue_id)
+		return false
+
+	while dialogue_manager.is_dialogue_active:
+		await get_tree().process_frame
+
+	return true
 
 
 func _nearest_area(areas: Array[Area3D]) -> Area3D:
@@ -337,6 +384,16 @@ func _update_hud() -> void:
 		_remaining_label.text = "LINGE RESTANT  %d" % remaining_clothes
 
 
+func _update_timer() -> void:
+	var seconds_remaining := ceili(_time_remaining)
+	if seconds_remaining == _displayed_time_seconds:
+		return
+	_displayed_time_seconds = seconds_remaining
+	_timer_label.text = "TEMPS RESTANT  %02d s" % seconds_remaining
+	var color := Color(1.0, 0.42, 0.35) if seconds_remaining <= 10 else Color(0.95, 0.96, 1.0)
+	_timer_label.add_theme_color_override("font_color", color)
+
+
 func _display_category(category: String) -> String:
 	match category:
 		"blanc":
@@ -360,7 +417,7 @@ func _build_hud() -> void:
 
 	var score_panel := PanelContainer.new()
 	score_panel.position = Vector2(26.0, 24.0)
-	score_panel.custom_minimum_size = Vector2(340.0, 112.0)
+	score_panel.custom_minimum_size = Vector2(340.0, 142.0)
 	score_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	score_panel.add_theme_stylebox_override("panel", _panel_style(Color(0.045, 0.075, 0.12, 0.92), Color(0.35, 0.68, 0.84)))
 	root.add_child(score_panel)
@@ -374,10 +431,12 @@ func _build_hud() -> void:
 	score_layout.add_child(title)
 	_score_label = Label.new()
 	_remaining_label = Label.new()
-	for label in [_score_label, _remaining_label]:
+	_timer_label = Label.new()
+	for label in [_score_label, _remaining_label, _timer_label]:
 		label.add_theme_font_size_override("font_size", 16)
 		label.add_theme_color_override("font_color", Color(0.95, 0.96, 1.0))
 		score_layout.add_child(label)
+	_update_timer()
 
 	var prompt_panel := PanelContainer.new()
 	prompt_panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)

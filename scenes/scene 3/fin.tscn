@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://whwpqlulg1d1"]
 
-[ext_resource type="Script" path="res://scenes/scene 3/fin.gd" id="1_fin"]
-[ext_resource type="Texture2D" path="res://assets/menu/fond.png" id="2_fond"]
+[ext_resource type="Script" uid="uid://uirbya87uoi4" path="res://scenes/scene 3/fin.gd" id="1_fin"]
+[ext_resource type="Texture2D" uid="uid://cdivojf2d5ud5" path="res://assets/menu/fond.png" id="2_fond"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
 bg_color = Color(0.055, 0.055, 0.055, 0.92)
@@ -28,16 +28,6 @@ shadow_color = Color(0, 0, 0, 0.35)
 shadow_size = 7
 shadow_offset = Vector2(0, 4)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
-bg_color = Color(0.08855983, 0.08855996, 0.08855986, 1)
-corner_radius_top_left = 14
-corner_radius_top_right = 14
-corner_radius_bottom_right = 14
-corner_radius_bottom_left = 14
-shadow_color = Color(0, 0, 0, 0.35)
-shadow_size = 9
-shadow_offset = Vector2(0, 4)
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_pressed"]
 bg_color = Color(0.033853274, 0.03385328, 0.033853255, 1)
 corner_radius_top_left = 14
@@ -47,6 +37,16 @@ corner_radius_bottom_left = 14
 shadow_color = Color(0, 0, 0, 0.45)
 shadow_size = 5
 shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
+bg_color = Color(0.08855983, 0.08855996, 0.08855986, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 9
+shadow_offset = Vector2(0, 4)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_focus"]
 
@@ -112,7 +112,7 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
 theme_override_font_sizes/font_size = 22
-text = "Bravo ! Tu as terminé le défi de frappe."
+text = "Bravo ! Tu as terminé les défis."
 horizontal_alignment = 1
 
 [node name="ReplayButton" type="Button" parent="Panel/VBoxContainer" unique_id=796966551]
@@ -121,11 +121,11 @@ custom_minimum_size = Vector2(240, 68)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxFlat_button")
-theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_focus")
 text = "REJOUER"

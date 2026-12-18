@@ -17,7 +17,7 @@ func _ready():
 	if animation_tree != null:
 		animation_tree.active = true
 		playback = animation_tree.get("parameters/playback") as AnimationNodeStateMachinePlayback
-	Dialogue.jouer("typerace-debut")
+	Dialogue.jouer("typerace-prof")
 
 func _physics_process(delta: float) -> void:
 

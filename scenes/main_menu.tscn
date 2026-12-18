@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ct7on1b826gja"]
 
 [ext_resource type="Script" uid="uid://bjxslt5t6t0x6" path="res://scripts/main_menu.gd" id="1_fu7sn"]
-[ext_resource type="Texture2D" path="res://assets/menu/fond.png" id="2_fond"]
+[ext_resource type="Texture2D" uid="uid://cdivojf2d5ud5" path="res://assets/menu/fond.png" id="2_fond"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t8uag"]
 bg_color = Color(0.19793725, 0.19793722, 0.19793722, 1)
@@ -128,7 +128,7 @@ grow_vertical = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.42745098)
 theme_override_constants/shadow_offset_y = 5
 theme_override_font_sizes/font_size = 60
-text = "Wander Way"
+text = "WanderWay"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -148,7 +148,7 @@ grow_vertical = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.42745098)
 theme_override_constants/shadow_offset_y = 5
 theme_override_font_sizes/font_size = 15
-text = "Créateur: Honoré Ran"
+text = "Créateur: Equipe Golem"
 horizontal_alignment = 2
 vertical_alignment = 1
 

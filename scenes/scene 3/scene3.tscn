@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dg46e7wam5dh7" path="res://assets/models/Character/Breathing Idle (1)_0.png" id="2_kcgba"]
 [ext_resource type="Texture2D" uid="uid://b1jqtna2l2cmn" path="res://assets/models/Character/Breathing Idle (1)_3.png" id="3_by8xa"]
 [ext_resource type="Texture2D" uid="uid://c2bgtsrvmclkw" path="res://assets/models/Character/Breathing Idle (1)_4.png" id="4_7hrrt"]
-[ext_resource type="Script" path="res://scripts/scene_features.gd" id="scene_features"]
+[ext_resource type="Script" uid="uid://wtn6rphq22gv" path="res://scripts/scene_features.gd" id="scene_features"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_j6f21"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
