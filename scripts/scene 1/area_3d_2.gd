@@ -1,12 +1,14 @@
 extends Area3D
 
-const DIALOGUE_ID := "cuisine-bebe"
+const DIALOGUE_ID := "cuisine-grandmere"
+const CHALLENGE_SCENE := "res://scenes/scene 1/scene3.tscn"
 const INTERACTION_DISTANCE := 3.5
 
 var player: CharacterBody3D
 var dialogue_manager: Node
 var _player_is_nearby := false
 var _dialogue_started := false
+var _scene_change_started := false
 var _prompt_label: Label
 
 
@@ -15,12 +17,12 @@ func _ready() -> void:
 	body_exited.connect(_on_body_exited)
 	player = _find_player()
 	if player == null:
-		push_error("Dialogue du bébé : Lucas est introuvable.")
+		push_error("Dialogue de cuisine : Lucas est introuvable.")
 		return
 
 	dialogue_manager = get_node_or_null("/root/DialogueManager")
 	if dialogue_manager == null:
-		push_error("Dialogue du bébé : DialogueManager introuvable.")
+		push_error("Dialogue de cuisine : DialogueManager introuvable.")
 		return
 
 	_build_prompt()
@@ -32,8 +34,9 @@ func _process(_delta: float) -> void:
 
 	if _dialogue_started:
 		_prompt_label.hide()
-		if not dialogue_manager.is_dialogue_active:
-			_dialogue_started = false
+		if not dialogue_manager.is_dialogue_active and not _scene_change_started:
+			_scene_change_started = true
+			Transition.aller_vers(CHALLENGE_SCENE)
 		return
 
 	_player_is_nearby = _horizontal_distance_squared(
@@ -84,14 +87,14 @@ func _is_lucas(body: CharacterBody3D) -> bool:
 
 func _build_prompt() -> void:
 	var canvas := CanvasLayer.new()
-	canvas.name = "InviteDialogueBebe"
+	canvas.name = "InviteDialogueCuisine"
 	add_child(canvas)
 
 	_prompt_label = Label.new()
 	_prompt_label.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	_prompt_label.offset_top = -76.0
 	_prompt_label.offset_bottom = -28.0
-	_prompt_label.text = "Appuie sur E pour parler au bébé"
+	_prompt_label.text = "Appuie sur E pour parler à Mamie"
 	_prompt_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_prompt_label.add_theme_font_size_override("font_size", 20)
 	_prompt_label.add_theme_color_override("font_color", Color(1.0, 1.0, 1.0))

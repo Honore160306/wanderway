@@ -57,6 +57,7 @@ omni_attenuation = 0.204
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, -10.5)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SalonFloor" unique_id=1685632132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.3932414)
 shape = SubResource("SalonFloorShape")
 
 [node name="player2" type="CharacterBody3D" parent="." unique_id=1313288266]
@@ -64,7 +65,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2522473, 7.4920406, -4.8561
 script = ExtResource("1_76mo5")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="player2" unique_id=1324036316]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41824245, -2.2429857, 1.9669113)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41824245, -4.7858434, 1.9669113)
 mesh = SubResource("CapsuleMesh_8qnfi")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player2" unique_id=681633152]
@@ -72,7 +73,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38365102, -2.1651883, 1.83
 shape = SubResource("CapsuleShape3D_fcq8d")
 
 [node name="Camera3D" type="Camera3D" parent="player2" unique_id=1486717926]
-transform = Transform3D(0.67761624, -0.564403, 0.47147164, 0.0027366043, 0.6430262, 0.76583934, -0.73541063, -0.51765496, 0.43726948, 1.2256162, 0.47753906, 3.0729358)
+transform = Transform3D(0.76738477, -0.46130645, 0.44532788, -0.023357952, 0.6739632, 0.7383956, -0.6407613, -0.5770354, 0.506414, 1.2256162, -2.4585576, 3.0729358)
 current = true
 
 [node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=123557542]

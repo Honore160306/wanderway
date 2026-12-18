@@ -24,14 +24,6 @@
 			"Appuie sur E pour répondre"
 		]
 	},
-	"cuisine-bebe": {
-		"nom": "Bébé",
-		"lignes": [
-			"Goo goo...",
-			"Le bébé sourit quand Lucas s'approche.",
-			"Il semble vouloir jouer."
-		]
-	},
 	"cuisine-lucas": {
 		"nom": "Lucas",
 		"lignes": [
@@ -69,18 +61,18 @@
 			"Cours vite, tu peux encore le rattraper !"
 		]
 	},
+	"rue_receveur_fin": {
+		"nom": "Receveur",
+		"lignes": [
+			"Monte vite, on allait partir sans toi !"
+		]
+	},
 	"typerace-fin": {
 		"nom": "Narrateur",
 		"lignes": [
 			"Félicitations Lucas ! Tu as terminé l'activité TypeRacer.",
 			"Tu as développé ta vitesse et ta précision de frappe.",
 			"Merci pour ta participation !"
-		]
-	},
-	"rue_receveur_fin": {
-		"nom": "Receveur",
-		"lignes": [
-			"Monte vite, on allait partir sans toi !"
 		]
 	}
 }
