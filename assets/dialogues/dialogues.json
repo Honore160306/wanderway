@@ -47,13 +47,21 @@
 			"Rends-toi à l'arrêt de bus pour prendre le bus."
 		]
 	},
-	"arret-bus-lucas": {
-		"nom": "Lucas",
-		"lignes": [
-			"Oh non ! J'ai raté le bus !",
-			"Clique E pour rattraper le bus."
-		]
-	},
+	"rue_arret_bus": {
+	"nom": "Lucas",
+	"lignes": [
+	  "Le bus est déjà passé ?",
+      "Je vais demander au receveur."
+	]
+  },
+ "arret-bus-lucas": {
+	"nom": "Princy",
+	"lignes": [
+	  "Il vient de partir, mon garçon !",
+      "Cours vite, tu peux encore le rattraper !"
+	]
+  },
+
 	"typerace-fin": {
 		"nom": "Narrateur",
 		"lignes": [
@@ -61,24 +69,8 @@
 			"Tu as développé ta vitesse et ta précision de frappe.",
 			"Merci pour ta participation !"
 		]
-	}
-}
-
-{
-  "rue_receveur_monologue": {
-	"nom": "Lucas",
-	"lignes": [
-	  "Le bus est déjà passé ?",
-      "Je vais demander au receveur."
-	]
-  },
-  "rue_receveur_intro": {
-	"nom": "Receveur",
-	"lignes": [
-	  "Il vient de partir, mon garçon !",
-      "Cours vite, tu peux encore le rattraper !"
-	]
-  },
+	},
+  
   "rue_receveur_fin": {
 	"nom": "Receveur",
 	"lignes": [
