@@ -41,7 +41,7 @@ custom_minimum_size = Vector2(600, 80)
 layout_mode = 2
 size_flags_vertical = 3
 bbcode_enabled = true
-text = "The quick brown fox jumps over the lazy dog."
+text = "Live and learn"
 
 [node name="InputText" type="TextEdit" parent="VBoxContainer" unique_id=414690326]
 custom_minimum_size = Vector2(600, 80)
