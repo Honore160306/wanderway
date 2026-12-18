@@ -75,6 +75,27 @@
 			"Monte vite, on allait partir sans toi !"
 		]
 	},
+	"objets_cache_scene1": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans la chambre.",
+			"Approche-toi d'un objet puis appuie sur E."
+		]
+	},
+	"objets_cache_scene2": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans cette rue.",
+			"Cherche-les avant de poursuivre ton chemin."
+		]
+	},
+	"objets_cache_scene3": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans la salle.",
+			"Approche-toi puis appuie sur E pour les trouver."
+		]
+	},
 	
 	"typerace-debut": {
 		"nom": "Prof",
@@ -87,8 +108,7 @@
 	"typerace-prof": {
 		"nom": "Prof",
 		"lignes": [
-			"Bonjour tu vas commencer ton examen pour tester
-			ta rapidité en typing."
+			"Bonjour tu vas commencer ton examen pour tester ta rapidité en typing."
 		]
 	},
 	

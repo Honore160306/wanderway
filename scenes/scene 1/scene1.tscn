@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://b6v1viaswk4px"]
 
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_1resx"]
+[ext_resource type="Script" path="res://scripts/scene_features.gd" id="scene_features"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5n27b"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -499,6 +500,8 @@ radius = 1.0
 height = 2.0
 
 [node name="Scene2" type="Node3D" unique_id=1136385969]
+script = ExtResource("scene_features")
+lieu = "scene1"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1318266872]
 environment = SubResource("Environment_h5h5c")
