@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="wanderway"
-run/main_scene="uid://bc8qghrkhw0ca"
+run/main_scene="uid://s1ony0ys7uur"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

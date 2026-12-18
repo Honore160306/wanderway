@@ -1268,6 +1268,16 @@ shape = SubResource("CapsuleShape3D_ueetv")
 [node name="BusJauneBlanc" parent="." unique_id=1055755624 instance=ExtResource("s_bus1")]
 transform = Transform3D(-0.99999994, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.99999994, 6.0298624, 0.08, -45.15623)
 
+[node name="FlecheBus" type="Label3D" parent="BusJauneBlanc" unique_id=414796113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 0)
+pixel_size = 0.025
+billboard = 1
+no_depth_test = true
+modulate = Color(1, 0.85, 0.1, 1)
+text = "▼"
+font_size = 96
+outline_size = 16
+
 [node name="Voiture1" parent="." unique_id=58455245 instance=ExtResource("s_car")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4637394, 0.08, -6.120678)
 direction = Vector3(0, 0, -1)
@@ -1275,16 +1285,11 @@ direction = Vector3(0, 0, -1)
 [node name="Voiture2" parent="." unique_id=1622740006 instance=ExtResource("s_bleue")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.168068, 0.08, -45)
 
-[node name="Voiture3" parent="." unique_id=450180551 instance=ExtResource("s_verte")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.255682, 0.08, -89.85162)
-vitesse = 16.0
-direction = Vector3(0, 0, -1)
-
 [node name="Voiture4" parent="." unique_id=1768690916 instance=ExtResource("s_bus2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.905451, 0.08, -88.307755)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.905451, 0.08, -105.76277)
 
 [node name="Voiture5" parent="." unique_id=734884112 instance=ExtResource("s_car")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -120)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -142.5611)
 
 [node name="Voiture6" parent="." unique_id=872961654 instance=ExtResource("s_bleue")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6894464, 0.08, -150)
@@ -1295,24 +1300,24 @@ direction = Vector3(0, 0, -1)
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.9979377, 0.08, -180)
 
 [node name="Voiture8" parent="." unique_id=539286763 instance=ExtResource("s_car")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.08, -210)
-vitesse = 16.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.08, -240.49323)
+vitesse = 18.0
 direction = Vector3(0, 0, -1)
 
 [node name="Voiture9" parent="." unique_id=1579660352 instance=ExtResource("s_bleue")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2184277, 0.08, -295.81082)
-vitesse = 16.0
+vitesse = 20.0
 direction = Vector3(0, 0, -1)
 
 [node name="Voiture10" parent="." unique_id=1873332821 instance=ExtResource("s_verte")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -270)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0.08, -243.12971)
 
 [node name="Voiture11" parent="." unique_id=1192372627 instance=ExtResource("s_car")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.092005, 0.08, -300)
 
 [node name="Voiture12" parent="." unique_id=954108488 instance=ExtResource("s_bleue")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.402279, 0.08, -361.81628)
-vitesse = 16.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.402279, 0.08, -396.6794)
+vitesse = 22.0
 direction = Vector3(0, 0, -1)
 
 [node name="Batiment" parent="." unique_id=526873324 instance=ExtResource("11_76exp")]
