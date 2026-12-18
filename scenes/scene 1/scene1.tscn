@@ -1,7 +1,7 @@
-[gd_scene format=4 uid="uid://b6v1viaswk4px"]
+[gd_scene format=4 uid="uid://bc8qghrkhw0ca"]
 
 [ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_1resx"]
-[ext_resource type="Script" path="res://scripts/scene_features.gd" id="scene_features"]
+[ext_resource type="Script" uid="uid://wtn6rphq22gv" path="res://scripts/scene_features.gd" id="scene_features"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5n27b"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -57,7 +57,6 @@ func _on_body_entered(body):
 size = Vector3(3.7335205, 2.8121033, 0.9686966)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v17w6"]
-load_path = "res://.godot/imported/wardrobe_wood_grain.png-e29fb020c5f2eb565f096d7704cc3350.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fhmr0"]
 resource_name = "wood_dark"
@@ -155,7 +154,6 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_6p4s4")
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h5h5c"]
-load_path = "res://.godot/imported/bedside_table_wood_grain.png-950ad202038c0ee85c4eaf3b30da0e38.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ja8pj"]
 resource_name = "wood_oak"
@@ -258,7 +256,6 @@ shadow_mesh = SubResource("ArrayMesh_vfopw")
 height = 2.2148438
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mshy8"]
-load_path = "res://.godot/imported/bed_single_wood_grain.png-bd7959f2ab7d4062e7921adcbc05b6a4.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k3alv"]
 resource_name = "wood_oak"

@@ -14,8 +14,9 @@ const GRAVITE = 30.0
 var playback
 
 func _ready():
-	animation_tree.active = true
-	playback = animation_tree.get("parameters/playback")
+	if animation_tree:
+		animation_tree.active = true
+		playback = animation_tree.get("parameters/playback")
 	Dialogue.jouer("typerace-debut")
 
 func _physics_process(delta: float) -> void:
@@ -36,14 +37,15 @@ func _physics_process(delta: float) -> void:
 		velocity.x = direction.x * SPEED
 		velocity.z = direction.z * SPEED
 
-		character.rotation.y = atan2(direction.x, direction.z)
+		if character:
+			character.rotation.y = atan2(direction.x, direction.z)
 	
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 
 	# Animations
-	if is_on_floor():
+	if playback != null and is_on_floor():
 		if Vector2(velocity.x, velocity.z).length() > 0.1:
 			if playback.get_current_node() != "mixamo_com_001":
 				playback.travel("mixamo_com_001")
@@ -52,7 +54,7 @@ func _physics_process(delta: float) -> void:
 				playback.travel("mixamo_com")
 
 	# Interaction avec le NPC
-	if Input.is_action_just_pressed("action") and ray_cast_3d.is_colliding():
+	if ray_cast_3d != null and npc != null and Input.is_action_just_pressed("action") and ray_cast_3d.is_colliding():
 		if ray_cast_3d.get_collider() == npc:
 			Dialogue.jouer("typerace-prof")
 			get_tree().change_scene_to_file("res://scenes/scene 3/scene3 (2).tscn")
