@@ -1,32 +1,26 @@
 extends Area3D
 
-const PLAYER_PATH: NodePath = ^"../../player2"
-const DIALOGUE_ID := "cuisine-grandmere"
-const CHALLENGE_SCENE := "res://scenes/scene 1/scene3.tscn"
+const DIALOGUE_ID := "cuisine-bebe"
 const INTERACTION_DISTANCE := 3.5
 
 var player: CharacterBody3D
-var grandmother: Node3D
 var dialogue_manager: Node
 var _player_is_nearby := false
 var _dialogue_started := false
-var _scene_change_started := false
 var _prompt_label: Label
 
 
 func _ready() -> void:
-	player = get_node_or_null(PLAYER_PATH) as CharacterBody3D
+	body_entered.connect(_on_body_entered)
+	body_exited.connect(_on_body_exited)
+	player = _find_player()
 	if player == null:
-		push_error("Dialogue de Mamie : Lucas est introuvable (%s)." % PLAYER_PATH)
-		return
-	grandmother = get_parent() as Node3D
-	if grandmother == null:
-		push_error("Dialogue de Mamie : nœud de Mamie introuvable.")
+		push_error("Dialogue du bébé : Lucas est introuvable.")
 		return
 
 	dialogue_manager = get_node_or_null("/root/DialogueManager")
 	if dialogue_manager == null:
-		push_error("Dialogue de Mamie : DialogueManager introuvable.")
+		push_error("Dialogue du bébé : DialogueManager introuvable.")
 		return
 
 	_build_prompt()
@@ -38,18 +32,26 @@ func _process(_delta: float) -> void:
 
 	if _dialogue_started:
 		_prompt_label.hide()
-		if not dialogue_manager.is_dialogue_active and not _scene_change_started:
-			_scene_change_started = true
-			var change_error := get_tree().change_scene_to_file(CHALLENGE_SCENE)
-			if change_error != OK:
-				push_error("Impossible de charger le défi du linge : %s" % CHALLENGE_SCENE)
+		if not dialogue_manager.is_dialogue_active:
+			_dialogue_started = false
 		return
 
 	_player_is_nearby = _horizontal_distance_squared(
 		player.global_position,
-		grandmother.global_position
+		global_position
 	) <= INTERACTION_DISTANCE * INTERACTION_DISTANCE
 	_prompt_label.visible = _player_is_nearby and not dialogue_manager.is_dialogue_active
+
+
+func _on_body_entered(body: Node3D) -> void:
+	if body is CharacterBody3D and _is_lucas(body):
+		player = body
+		_player_is_nearby = true
+
+
+func _on_body_exited(body: Node3D) -> void:
+	if body is CharacterBody3D and body == player:
+		_player_is_nearby = false
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -66,16 +68,30 @@ func _unhandled_input(event: InputEvent) -> void:
 		_dialogue_started = dialogue_manager.start_dialogue(DIALOGUE_ID)
 
 
+func _find_player() -> CharacterBody3D:
+	var current_scene := get_tree().current_scene
+	if current_scene == null:
+		return null
+	for node in current_scene.find_children("*", "CharacterBody3D", true, false):
+		if _is_lucas(node as CharacterBody3D):
+			return node as CharacterBody3D
+	return null
+
+
+func _is_lucas(body: CharacterBody3D) -> bool:
+	return is_instance_valid(body) and (body.name == &"player" or body.name == &"player2")
+
+
 func _build_prompt() -> void:
 	var canvas := CanvasLayer.new()
-	canvas.name = "InviteDialogueMamie"
+	canvas.name = "InviteDialogueBebe"
 	add_child(canvas)
 
 	_prompt_label = Label.new()
 	_prompt_label.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	_prompt_label.offset_top = -76.0
 	_prompt_label.offset_bottom = -28.0
-	_prompt_label.text = "Appuie sur E pour parler à Mamie"
+	_prompt_label.text = "Appuie sur E pour parler au bébé"
 	_prompt_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_prompt_label.add_theme_font_size_override("font_size", 20)
 	_prompt_label.add_theme_color_override("font_color", Color(1.0, 1.0, 1.0))
