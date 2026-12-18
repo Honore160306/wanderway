@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bc8qghrkhw0ca"]
+[gd_scene format=3 uid="uid://dxgdoq6ht6r4v"]
 
 [ext_resource type="Script" uid="uid://bag3vwbc463f" path="res://scripts/scene 1/player_cuisine.gd" id="1_76mo5"]
 [ext_resource type="Script" uid="uid://gn0hkdx6qscu" path="res://scripts/scene 1/area_3d_2.gd" id="2_8qnfi"]

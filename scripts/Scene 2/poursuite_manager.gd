@@ -18,6 +18,14 @@ var _fin := false
 func _ready() -> void:
 	nom_minijeu = "esquive"
 	GameState.minijeu_en_cours = "esquive"
+	var couche := CanvasLayer.new()
+	couche.layer = 10
+	add_child(couche)
+	var tentative := Label.new()
+	tentative.position = Vector2(40, 40)
+	tentative.add_theme_font_size_override("font_size", 32)
+	tentative.text = "Tentatives : %d" % GameState.tentatives_esquive
+	couche.add_child(tentative)
 	lucas.add_to_group("joueur")
 	bus.rattrape.connect(_victoire)
 	_son.stream = musique if musique else load("res://assets/music/poursuit.mp3")

@@ -29,4 +29,8 @@ func _vehicule_devant() -> bool:
 
 func _on_body_entered(corps: Node3D) -> void:
 	if corps.is_in_group("joueur"):
-		get_tree().reload_current_scene.call_deferred()
+		GameState.tentatives_esquive -= 1
+		if GameState.tentatives_esquive > 0:
+			get_tree().reload_current_scene.call_deferred()
+		else:
+			get_tree().change_scene_to_file.call_deferred("res://scenes/scene 2/scene2.tscn")

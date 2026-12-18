@@ -19,6 +19,7 @@ var point_arrivee := ""
 var lieu_retour := ""
 ## Nom du minijeu en cours (fixé par le lieu avant le lancement).
 var minijeu_en_cours := ""
+var tentatives_esquive := 3
 
 
 func _ready() -> void:
@@ -83,6 +84,7 @@ func reinitialiser() -> void:
 	point_arrivee = ""
 	lieu_retour = ""
 	minijeu_en_cours = ""
+	tentatives_esquive = 3
 
 
 ## Définit les touches par code : flèches, ZQSD/WASD (position physique des
