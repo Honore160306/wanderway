@@ -45,6 +45,7 @@ func _victoire() -> void:
 	_son.stop()
 	await Dialogue.jouer("rue_receveur_fin")
 	terminer(true, maxi(100, 1000 - int(_temps * 20.0)))
+	get_tree().change_scene_to_file("res://scenes/scene 3/scene3.tscn")
 
 
 func retour() -> void:
