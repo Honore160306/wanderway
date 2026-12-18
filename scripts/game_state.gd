@@ -12,6 +12,7 @@ var drapeaux: Dictionary = {}
 var inventaire: Array[String] = []
 ## Résultats des minijeux : nom -> { "reussi": bool, "score": int }
 var minijeux: Dictionary = {}
+var objets_cache: Dictionary = {}
 
 ## Repère (Marker2D) où le joueur apparaît dans la prochaine scène.
 var point_arrivee := ""
@@ -75,12 +76,32 @@ func drapeau_minijeu(nom: String) -> String:
 	return "minijeu_" + nom + "_reussi"
 
 
+func trouver_objet_cache(lieu: String, id: String) -> void:
+	var objets: Array = objets_cache.get(lieu, [])
+	if id not in objets:
+		objets.append(id)
+		objets_cache[lieu] = objets
+
+
+func objet_cache_trouve(lieu: String, id: String) -> bool:
+	return id in objets_cache.get(lieu, [])
+
+
+func nombre_objets_cache(lieu: String) -> int:
+	return objets_cache.get(lieu, []).size()
+
+
+func objets_cache_fini(lieu: String) -> bool:
+	return nombre_objets_cache(lieu) >= 3
+
+
 # --- Divers -----------------------------------------------------------------
 
 func reinitialiser() -> void:
 	drapeaux.clear()
 	inventaire.clear()
 	minijeux.clear()
+	objets_cache.clear()
 	point_arrivee = ""
 	lieu_retour = ""
 	minijeu_en_cours = ""

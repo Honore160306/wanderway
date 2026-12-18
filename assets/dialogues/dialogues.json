@@ -8,7 +8,7 @@
 			"Appuie sur E pour parler ou interagir avec les objets.",
 			"Rends-toi dans la cuisine."
 		]
-	},  
+	},
 	"cuisine_arrivee": {
 		"nom": "Narrateur",
 		"lignes": [
@@ -73,6 +73,27 @@
 			"Goo goo...",
 			"Le bébé sourit quand Lucas s'approche.",
 			"Il semble vouloir jouer."
+		]
+	},
+	"objets_cache_scene1": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans la chambre.",
+			"Approche-toi d'un objet puis appuie sur E."
+		]
+	},
+	"objets_cache_scene2": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans cette rue.",
+			"Cherche-les avant de poursuivre ton chemin."
+		]
+	},
+	"objets_cache_scene3": {
+		"nom": "Narrateur",
+		"lignes": [
+			"Trois objets sont cachés dans la salle.",
+			"Approche-toi puis appuie sur E pour les trouver."
 		]
 	},
 	"typerace-debut": {

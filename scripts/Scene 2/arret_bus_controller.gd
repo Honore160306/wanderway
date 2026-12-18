@@ -2,8 +2,8 @@ extends Node3D
 
 @export_file("*.tscn") var scene_poursuite := "res://scenes/scene 2/scene2_2.tscn"
 
-@onready var lucas: Node3D = $player
-@onready var receveur: Node3D = $npc
+@onready var lucas: Node3D = get_node("../player")
+@onready var receveur: Node3D = get_node("../npc")
 
 
 func _ready() -> void:
