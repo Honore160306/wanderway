@@ -9,7 +9,6 @@ const CHALLENGE_TIME_LIMIT := 60.0
 const FINISH_DIALOGUE_ID := "cuisine-grandmere-fin"
 const BABY_DIALOGUE_ID := "cuisine-bebe"
 const NEXT_SCENE := "res://scenes/scene 2/scene2.tscn"
-const TIMEOUT_SCENE := "res://scenes/scene 2/scene2_2.tscn"
 const BASKET_PATHS := {
 	"blanc": ^"../environnement/decort/Pannier1",
 	"bleu": ^"../environnement/decort/Pannier2",
@@ -299,7 +298,7 @@ func _expire_challenge() -> void:
 		_music_player.stop()
 	GameState.minijeu_en_cours = "esquive"
 	GameState.tentatives_esquive = 3
-	Transition.aller_vers(TIMEOUT_SCENE)
+	Transition.aller_vers(NEXT_SCENE)
 
 
 func _play_completion_dialogues() -> void:
