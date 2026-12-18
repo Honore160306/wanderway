@@ -109,7 +109,7 @@ func _charger() -> void:
 func _construire() -> void:
 	_panneau = PanelContainer.new()
 	var style := StyleBoxFlat.new()
-	style.bg_color = Color("222E76")
+	style.bg_color = Color("585244ff")
 	style.set_corner_radius_all(14)
 	style.set_content_margin_all(18)
 	_panneau.add_theme_stylebox_override("panel", style)
