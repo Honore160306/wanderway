@@ -1,3 +1,30 @@
-[gd_scene format=3 uid="uid://67gae5sbp0ju"]
+[gd_scene format=3 uid="uid://c1m3j14gakgth"]
 
-[node name="Player" type="Node2D" unique_id=1926823442]
+[ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_plw5h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t8uag"]
+albedo_color = Color(0.47419828, 0.63896346, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_t8uag"]
+material = SubResource("StandardMaterial3D_t8uag")
+height = 2.71875
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_t8uag"]
+height = 2.7006836
+
+[node name="player" type="CharacterBody3D" unique_id=462418379]
+script = ExtResource("1_plw5h")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2132464125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.098, 0)
+mesh = SubResource("CapsuleMesh_t8uag")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=157352791]
+transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 0, 3.1429539, 2.9773917)
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1834083388]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.9350176, -0.3470199)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=993108510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10473633, 0)
+shape = SubResource("CapsuleShape3D_t8uag")
