@@ -1,6 +1,7 @@
 extends Node3D
 
 const PLAYER_PATH: NodePath = ^"../player2"
+const TRIAGE_MUSIC: AudioStream = preload("res://assets/music/triage_scene1.mp3")
 const SCORE_CORRECT := 10
 const PENALTY_WRONG := 5
 const FINISH_DIALOGUE_ID := "cuisine-grandmere-fin"
@@ -25,6 +26,7 @@ const ITEM_CATEGORIES := ["blanc", "bleu", "fonce", "blanc", "bleu", "fonce", "b
 var player: CharacterBody3D
 var _interaction_anchor: Node3D
 var dialogue_manager: Node
+var _music_player: AudioStreamPlayer
 var held_item: Area3D
 var score := 0
 var remaining_clothes := 0
@@ -47,6 +49,11 @@ func _ready() -> void:
 	if player == null:
 		push_error("Tri du linge : joueur introuvable (%s)." % PLAYER_PATH)
 		return
+	_music_player = AudioStreamPlayer.new()
+	_music_player.name = "MusiqueTriage"
+	_music_player.stream = TRIAGE_MUSIC
+	add_child(_music_player)
+	_music_player.play()
 	_interaction_anchor = player.find_child("MeshInstance3D", true, false) as Node3D
 	if _interaction_anchor == null:
 		_interaction_anchor = player

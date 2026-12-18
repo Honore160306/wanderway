@@ -8,7 +8,7 @@
 			"Appuie sur E pour parler ou interagir avec les objets.",
 			"Rends-toi dans la cuisine."
 		]
-	},
+	},  
 	"cuisine_arrivee": {
 		"nom": "Narrateur",
 		"lignes": [

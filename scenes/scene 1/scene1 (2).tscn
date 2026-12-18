@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://cs838a5oaq7mq"]
+[gd_scene format=3 uid="uid://dcrcbp3q0iew6"]
 
-[ext_resource type="Script" uid="uid://cn0smjxhcy8rm" path="res://scripts/scene 3/player.gd" id="1_v17w6"]
+[ext_resource type="Script" uid="uid://dpgtintjid3lx" path="res://scripts/scene 1/player.gd" id="1_v17w6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5n27b"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -65,6 +65,7 @@ shape = SubResource("CapsuleShape3D_mshy8")
 
 [node name="Camera3D" type="Camera3D" parent="player" unique_id=1993763514]
 transform = Transform3D(1, 0, 0, 0, 0.64530027, 0.763929, 0, -0.763929, 0.64530027, 0, 3.1429539, 2.9773917)
+current = true
 
 [node name="environnement" type="Node3D" parent="." unique_id=2106720797]
 
